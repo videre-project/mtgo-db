@@ -1,6 +1,6 @@
 {
   "month": "2010-07",
-  "generated_at": "2026-11-01T23:33:48.678Z",
+  "generated_at": "2026-12-01T06:02:31.160Z",
   "source": "postgres-replica-prod",
   "format": "csv",
   "compression": 9,
@@ -57,7 +57,7 @@
     {
       "name": "standings",
       "file": "standings.dump.gz",
-      "bytes": 17218,
+      "bytes": 17107,
       "columns": [
         "event_id",
         "rank",
