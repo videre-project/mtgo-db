@@ -1,6 +1,6 @@
 {
   "month": "2011-03",
-  "generated_at": "2026-12-01T06:02:41.517Z",
+  "generated_at": "2027-01-01T06:02:35.153Z",
   "source": "postgres-replica-prod",
   "format": "csv",
   "compression": 9,
