@@ -15499,7 +15499,7 @@
     },
     {
       "month": "2010-01",
-      "commit": "918d0ce0a62dfccc8b443f75da8c46617d0d751e",
+      "commit": "8fce43da47d66144736892a2b7b1205a828f55c3",
       "profiles": [
         "events",
         "cards"
@@ -15550,7 +15550,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 32285,
+          "bytes": 32623,
           "columns": [
             "event_id",
             "rank",
@@ -15763,7 +15763,7 @@
     },
     {
       "month": "2010-02",
-      "commit": "2863b79bdb5adaef4b7dd68a63b07a8d9c729117",
+      "commit": "853bc092d438cc463300925aa72dba44627bc92c",
       "profiles": [
         "events",
         "cards"
@@ -15814,7 +15814,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 16912,
+          "bytes": 16883,
           "columns": [
             "event_id",
             "rank",
@@ -16027,7 +16027,7 @@
     },
     {
       "month": "2010-03",
-      "commit": "162d53f58647f0e71df59a8cbfb2df0140421d0a",
+      "commit": "9a87f539700133e3267c45539cfc2a90232222e7",
       "profiles": [
         "events",
         "cards"
@@ -16078,7 +16078,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 17727,
+          "bytes": 17697,
           "columns": [
             "event_id",
             "rank",
@@ -16291,7 +16291,7 @@
     },
     {
       "month": "2010-04",
-      "commit": "cd0a4cebbc06297cf93aceb3e99d6a68dd9f46a3",
+      "commit": "b788cbd124f287ccf4169fd702d6c09e64baf138",
       "profiles": [
         "events",
         "cards"
@@ -16342,7 +16342,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 28972,
+          "bytes": 29187,
           "columns": [
             "event_id",
             "rank",
@@ -16555,7 +16555,7 @@
     },
     {
       "month": "2010-05",
-      "commit": "779aa59a9e785a3035f9e3869860e23dcbde97e2",
+      "commit": "18049d17b6982ccf3ea440de9a70825ee0613958",
       "profiles": [
         "events"
       ],
@@ -16605,7 +16605,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 14030,
+          "bytes": 13964,
           "columns": [
             "event_id",
             "rank",
@@ -16643,7 +16643,7 @@
     },
     {
       "month": "2010-06",
-      "commit": "4a66ac18346daae3be903a8a5720dc2e496816cb",
+      "commit": "a40a0491d472669ad587cfe66fb4eedabf38731e",
       "profiles": [
         "events"
       ],
@@ -16693,7 +16693,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 23196,
+          "bytes": 23163,
           "columns": [
             "event_id",
             "rank",
@@ -16731,7 +16731,7 @@
     },
     {
       "month": "2010-07",
-      "commit": "3921ce7d8b33929bdd07872182da28bf679e57c3",
+      "commit": "f237896fbe8ad2f051b66ce9d30104532bf71692",
       "profiles": [
         "events",
         "cards"
@@ -16782,7 +16782,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 17107,
+          "bytes": 17151,
           "columns": [
             "event_id",
             "rank",
@@ -16995,7 +16995,7 @@
     },
     {
       "month": "2010-08",
-      "commit": "fce40efb6b18e8cf1988402491afa53a90139c83",
+      "commit": "9ed8a562f030c0c09e24c7e136986341875b774b",
       "profiles": [
         "events",
         "cards"
@@ -17046,7 +17046,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 18929,
+          "bytes": 19001,
           "columns": [
             "event_id",
             "rank",
@@ -17259,7 +17259,7 @@
     },
     {
       "month": "2010-09",
-      "commit": "33cbaa623f7cc168538b0682857446a0415b9ebe",
+      "commit": "95dc7b822110ce931c1810fd86c226dcec460384",
       "profiles": [
         "events",
         "cards"
@@ -17310,7 +17310,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 32250,
+          "bytes": 32371,
           "columns": [
             "event_id",
             "rank",
@@ -17523,7 +17523,7 @@
     },
     {
       "month": "2010-10",
-      "commit": "341c3ec4f2efa97e10a572482f5cba7ab64eaa3c",
+      "commit": "eb7c0c1dce4e1f896485618250c3e1873b3196e3",
       "profiles": [
         "events",
         "cards"
@@ -17574,7 +17574,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 10450,
+          "bytes": 10448,
           "columns": [
             "event_id",
             "rank",
@@ -17787,7 +17787,7 @@
     },
     {
       "month": "2010-11",
-      "commit": "e2084b56d92fa952beb61eb02156c99fc0e368d6",
+      "commit": "a53dd9ae7456cc69f5e7f7f4662dd114c7f57cbb",
       "profiles": [
         "events",
         "cards"
@@ -17838,7 +17838,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 23952,
+          "bytes": 23888,
           "columns": [
             "event_id",
             "rank",
@@ -18051,7 +18051,7 @@
     },
     {
       "month": "2010-12",
-      "commit": "e7566306235153ee450271d0bc54d4cc36993f30",
+      "commit": "921b5f30f05d2d8944daa7fd6033e65179ef169f",
       "profiles": [
         "events"
       ],
@@ -18101,7 +18101,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 13642,
+          "bytes": 13667,
           "columns": [
             "event_id",
             "rank",
@@ -18139,7 +18139,7 @@
     },
     {
       "month": "2011-01",
-      "commit": "594611684dae7490dd17cb31bf275ea18b0b4fad",
+      "commit": "ba16c087d1eda5e1e1c4fd3ed5aea7f727a7eb6f",
       "profiles": [
         "events"
       ],
@@ -18189,7 +18189,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 29105,
+          "bytes": 29248,
           "columns": [
             "event_id",
             "rank",
@@ -18227,7 +18227,7 @@
     },
     {
       "month": "2011-02",
-      "commit": "19d0f4950b9518b1e852a00cf201ad9a9518d4ca",
+      "commit": "0711dd3e7d44ee9ac7d681d8815b211478568d47",
       "profiles": [
         "events",
         "cards"
@@ -18278,7 +18278,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 39992,
+          "bytes": 40055,
           "columns": [
             "event_id",
             "rank",
@@ -18491,7 +18491,7 @@
     },
     {
       "month": "2011-03",
-      "commit": "3ece217b7205b4aa98f2c92c344f48d6e4c8b412",
+      "commit": "42a541b1df10ba47d922d8ac36f3f107a0a6a6c3",
       "profiles": [
         "events"
       ],
@@ -18579,7 +18579,7 @@
     },
     {
       "month": "2011-04",
-      "commit": "798e12184cfcd52f433b0529e77c5433435add58",
+      "commit": "f4beda5d03794c3c8ee6797d30de5e4c2b075825",
       "profiles": [
         "events",
         "cards"
@@ -18630,7 +18630,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 40332,
+          "bytes": 40703,
           "columns": [
             "event_id",
             "rank",
@@ -18843,7 +18843,7 @@
     },
     {
       "month": "2011-05",
-      "commit": "3da71ceea1c1d0ad34c47301c601e937874d5a00",
+      "commit": "d2a45349983b6635ce9d69176a9070b840f6a1a3",
       "profiles": [
         "events",
         "cards"
@@ -18894,7 +18894,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 36292,
+          "bytes": 36624,
           "columns": [
             "event_id",
             "rank",
@@ -19107,7 +19107,7 @@
     },
     {
       "month": "2011-06",
-      "commit": "4dc1baaebca51bedfaa2e5b447ca6eca3b950dc0",
+      "commit": "6bd5e9dcf1b55645836725d829b4c8fd6d2dd65d",
       "profiles": [
         "events",
         "cards"
@@ -19158,7 +19158,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 38626,
+          "bytes": 38716,
           "columns": [
             "event_id",
             "rank",
@@ -19371,7 +19371,7 @@
     },
     {
       "month": "2011-07",
-      "commit": "b91529d2083e494463ecacbfa49f2a08741d1524",
+      "commit": "1eb7a5d0d63d41a6e7964742cc6fc6875f2e0f10",
       "profiles": [
         "events",
         "cards"
@@ -19422,7 +19422,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 50022,
+          "bytes": 49426,
           "columns": [
             "event_id",
             "rank",
@@ -19635,7 +19635,7 @@
     },
     {
       "month": "2011-08",
-      "commit": "f49a505667ac6848b12c4a9eb2bddbd9f785789a",
+      "commit": "e29cdf499540def4d5c0759b008d4a4313c468e8",
       "profiles": [
         "events",
         "cards"
@@ -19686,7 +19686,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 59006,
+          "bytes": 59474,
           "columns": [
             "event_id",
             "rank",
@@ -19899,7 +19899,7 @@
     },
     {
       "month": "2011-09",
-      "commit": "330e0fc225119359bdd1847c32a4a76e5515ebf7",
+      "commit": "c3628e8e07e9188e9ea6d771d85894b71b91ccd8",
       "profiles": [
         "events",
         "cards"
@@ -19950,7 +19950,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 64829,
+          "bytes": 65401,
           "columns": [
             "event_id",
             "rank",
@@ -20163,7 +20163,7 @@
     },
     {
       "month": "2011-10",
-      "commit": "0dec80e6cff2760fe6084210a724f27f8f6494d7",
+      "commit": "26fc668359e434f46700806ea4614fa0fcd90385",
       "profiles": [
         "events"
       ],
@@ -20213,7 +20213,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 47026,
+          "bytes": 47442,
           "columns": [
             "event_id",
             "rank",
@@ -20251,7 +20251,7 @@
     },
     {
       "month": "2011-11",
-      "commit": "c6a3dd03f832e87d23aac9b04d9084801fc5d837",
+      "commit": "fd3e03a88099bbd89fd3e838f8c533d6838ca5fb",
       "profiles": [
         "events",
         "cards"
@@ -20302,7 +20302,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 42535,
+          "bytes": 41660,
           "columns": [
             "event_id",
             "rank",
@@ -20515,7 +20515,7 @@
     },
     {
       "month": "2011-12",
-      "commit": "6208c542021aa8d1376c9a478ab495686c246e31",
+      "commit": "5e30c720fb0e54c9ecb003cc8806f3cd1ccbe056",
       "profiles": [
         "events"
       ],
@@ -20565,7 +20565,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 36830,
+          "bytes": 36772,
           "columns": [
             "event_id",
             "rank",
@@ -20603,7 +20603,7 @@
     },
     {
       "month": "2012-01",
-      "commit": "e3f2381465cee50354ea5f5fe68f07971a2e0757",
+      "commit": "4d8c37e70a0ba71c6432b2ee0d361dc6878b51b8",
       "profiles": [
         "events"
       ],
@@ -20653,7 +20653,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 57880,
+          "bytes": 57777,
           "columns": [
             "event_id",
             "rank",
@@ -20691,7 +20691,7 @@
     },
     {
       "month": "2012-02",
-      "commit": "46ff7eb7187422ae454d7abb302ad06a4899b61e",
+      "commit": "ab345383f81094b66c07ee3d48048774113ad371",
       "profiles": [
         "events",
         "cards"
@@ -20742,7 +20742,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 83810,
+          "bytes": 83485,
           "columns": [
             "event_id",
             "rank",
@@ -20955,7 +20955,7 @@
     },
     {
       "month": "2012-03",
-      "commit": "b11bd9b72faf6bba88304f7e6f5dcf6efc9bcb11",
+      "commit": "c1fdf5dc9da07587afc3c31d5834792bdae66e22",
       "profiles": [
         "events",
         "cards"
@@ -21006,7 +21006,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 83055,
+          "bytes": 83211,
           "columns": [
             "event_id",
             "rank",
@@ -21219,7 +21219,7 @@
     },
     {
       "month": "2012-04",
-      "commit": "964c7f3933ac42fb822ff1969329f4e9b195be77",
+      "commit": "7ffe9f9d6a17043c89c96eaa397b4a5dc4f14dcf",
       "profiles": [
         "events"
       ],
@@ -21269,7 +21269,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 68227,
+          "bytes": 67918,
           "columns": [
             "event_id",
             "rank",
@@ -21307,7 +21307,7 @@
     },
     {
       "month": "2012-05",
-      "commit": "d59614a344fee886f45d22586871543727c797dc",
+      "commit": "96de12ec7c4bf5790577bdfc03574e878889edd2",
       "profiles": [
         "events",
         "cards"
@@ -21358,7 +21358,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 43828,
+          "bytes": 43666,
           "columns": [
             "event_id",
             "rank",
@@ -21571,7 +21571,7 @@
     },
     {
       "month": "2012-06",
-      "commit": "33c12ad5643cb2c7da774fa25d4e628848e2cc22",
+      "commit": "44e53a735697c3187223f8fcb4bf166fd71283e2",
       "profiles": [
         "events",
         "cards"
@@ -21622,7 +21622,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 53394,
+          "bytes": 53591,
           "columns": [
             "event_id",
             "rank",
@@ -21835,7 +21835,7 @@
     },
     {
       "month": "2012-07",
-      "commit": "49b7960f5de8c62216e8f262fb91f568b47a5ec4",
+      "commit": "9bc26fcf4ed430c3575f4d13c5f7242b1294d5c2",
       "profiles": [
         "events",
         "cards"
@@ -21886,7 +21886,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 42364,
+          "bytes": 42419,
           "columns": [
             "event_id",
             "rank",
@@ -22099,7 +22099,7 @@
     },
     {
       "month": "2012-08",
-      "commit": "45b17a7a1f1a72a6965f2fd3f40b914c103c516f",
+      "commit": "6fd522afcd63f9cf45e19dc0eb7c994b04ed44d9",
       "profiles": [
         "events",
         "cards"
@@ -22150,7 +22150,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 71793,
+          "bytes": 72135,
           "columns": [
             "event_id",
             "rank",
@@ -22363,7 +22363,7 @@
     },
     {
       "month": "2012-09",
-      "commit": "5f760304ffc7120f0f8ffdad9ffc56f13f0a4550",
+      "commit": "2b3372fd55d7ad9952012ea6ae8b6223dd9f44a7",
       "profiles": [
         "events",
         "cards"
@@ -22414,7 +22414,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 93751,
+          "bytes": 93918,
           "columns": [
             "event_id",
             "rank",
@@ -22627,7 +22627,7 @@
     },
     {
       "month": "2012-10",
-      "commit": "a531ac57d03c0a951e7178681542da8705e921ff",
+      "commit": "5747fccffb933bfd33b76447aa5a4b321dc764b6",
       "profiles": [
         "events",
         "cards"
@@ -22678,7 +22678,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 27730,
+          "bytes": 28069,
           "columns": [
             "event_id",
             "rank",
@@ -22891,7 +22891,7 @@
     },
     {
       "month": "2012-11",
-      "commit": "d57c7b3f11f0494f59ce62f10c25cc171a23819d",
+      "commit": "dff91172407c1db2e0875782c0a24e9a48a13f6a",
       "profiles": [
         "events"
       ],
@@ -22941,7 +22941,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 26093,
+          "bytes": 26022,
           "columns": [
             "event_id",
             "rank",
@@ -22979,7 +22979,7 @@
     },
     {
       "month": "2012-12",
-      "commit": "6a5028c042595ba1bf8264e8c636c13446ce7f16",
+      "commit": "c8ffb9d8253c4139220e7c37b361d6ecf6587f85",
       "profiles": [
         "events"
       ],
@@ -23029,7 +23029,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 32237,
+          "bytes": 32011,
           "columns": [
             "event_id",
             "rank",
@@ -23067,7 +23067,7 @@
     },
     {
       "month": "2013-01",
-      "commit": "a0e1257d33a85c5863956e30cf72db1bc35f64e5",
+      "commit": "d4ebfe9e26d68e4155d1863321895032d5a00269",
       "profiles": [
         "events"
       ],
@@ -23117,7 +23117,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 44556,
+          "bytes": 44432,
           "columns": [
             "event_id",
             "rank",
@@ -23155,7 +23155,7 @@
     },
     {
       "month": "2013-02",
-      "commit": "fafadf7e46e0c9ef61115434fe235f3c5e4f0d41",
+      "commit": "cbe3af41060ba0a09f2be316cf070643b1f63eb2",
       "profiles": [
         "events",
         "cards"
@@ -23206,7 +23206,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 34943,
+          "bytes": 34871,
           "columns": [
             "event_id",
             "rank",
@@ -23419,7 +23419,7 @@
     },
     {
       "month": "2013-03",
-      "commit": "166e5c2624899284704135229d7ad0e6dbb090bb",
+      "commit": "10e04e822203beb6f07351ff211d437fc66cc3d8",
       "profiles": [
         "events",
         "cards"
@@ -23470,7 +23470,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 44107,
+          "bytes": 44222,
           "columns": [
             "event_id",
             "rank",
@@ -23683,7 +23683,7 @@
     },
     {
       "month": "2013-04",
-      "commit": "ce048f3f89d71b08b69f8eb45cba13fba7fd0855",
+      "commit": "1e699ae4f7a0cb2d28e6d65e4b9dceabf099fd24",
       "profiles": [
         "events"
       ],
@@ -23733,7 +23733,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 34666,
+          "bytes": 34531,
           "columns": [
             "event_id",
             "rank",
@@ -23771,7 +23771,7 @@
     },
     {
       "month": "2013-05",
-      "commit": "6cc44ea977351878da4ea86151d3caac75600c3e",
+      "commit": "a6cacf2143f83c324ddde2437a58a5786bea5c74",
       "profiles": [
         "events",
         "cards"
@@ -23822,7 +23822,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 28365,
+          "bytes": 28444,
           "columns": [
             "event_id",
             "rank",
@@ -24035,7 +24035,7 @@
     },
     {
       "month": "2013-06",
-      "commit": "b8c1518b43d607305592f7af096eb687ba5df332",
+      "commit": "6cf557d9ff370d782c13c098053b378abc592fd4",
       "profiles": [
         "events",
         "cards"
@@ -24086,7 +24086,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 29301,
+          "bytes": 29393,
           "columns": [
             "event_id",
             "rank",
@@ -24299,7 +24299,7 @@
     },
     {
       "month": "2013-07",
-      "commit": "1a4b9598e3ba03d70ae1073a5f71dfd498d896f7",
+      "commit": "349050de1fe202568a7a622c1423cd52b9d747df",
       "profiles": [
         "events",
         "cards"
@@ -24350,7 +24350,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 25539,
+          "bytes": 25382,
           "columns": [
             "event_id",
             "rank",
@@ -24563,7 +24563,7 @@
     },
     {
       "month": "2013-08",
-      "commit": "fd3fc56f2a45ac1a97d8aadf6c04997566d94464",
+      "commit": "a62c94b57e5af19a880ac410b499abd4fd214070",
       "profiles": [
         "events",
         "cards"
@@ -24614,7 +24614,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 20585,
+          "bytes": 20505,
           "columns": [
             "event_id",
             "rank",
@@ -24827,7 +24827,7 @@
     },
     {
       "month": "2013-09",
-      "commit": "401605dfd2d13ba11122cffd47317ee255621a87",
+      "commit": "40db3e5e1ebbc488747adc55e5f4be96ea8990d4",
       "profiles": [
         "events",
         "cards"
@@ -24878,7 +24878,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 24853,
+          "bytes": 25224,
           "columns": [
             "event_id",
             "rank",
@@ -25091,7 +25091,7 @@
     },
     {
       "month": "2013-10",
-      "commit": "78ef6bd02d68b27ea8eeed755dad7e4402c6cb05",
+      "commit": "25f6f6686455a3567c25a41e1842af533e7a2797",
       "profiles": [
         "events"
       ],
@@ -25141,7 +25141,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 42826,
+          "bytes": 42801,
           "columns": [
             "event_id",
             "rank",
@@ -25443,7 +25443,7 @@
     },
     {
       "month": "2013-12",
-      "commit": "277a83e245d7e41a7be3148673ee017941894e14",
+      "commit": "e05f98bb193f0b70ceb6bf67c61acb670cfa39e0",
       "profiles": [
         "events"
       ],
@@ -25493,7 +25493,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 13210,
+          "bytes": 13184,
           "columns": [
             "event_id",
             "rank",
@@ -25531,7 +25531,7 @@
     },
     {
       "month": "2014-01",
-      "commit": "a9559d74dd6908344a833f42bb64763154d9c887",
+      "commit": "c8bfcd554a4a0aaf90251c6e6fcf3145c2403f9f",
       "profiles": [
         "events"
       ],
@@ -25581,7 +25581,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 31247,
+          "bytes": 30975,
           "columns": [
             "event_id",
             "rank",
@@ -25619,7 +25619,7 @@
     },
     {
       "month": "2014-02",
-      "commit": "208b042004c6159e4c5096b1310a7c237be0fefe",
+      "commit": "b42dc031657a103c2e44fc4bbaffe437fd24fa7c",
       "profiles": [
         "events",
         "cards"
@@ -25670,7 +25670,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 24570,
+          "bytes": 24214,
           "columns": [
             "event_id",
             "rank",
@@ -25883,7 +25883,7 @@
     },
     {
       "month": "2014-03",
-      "commit": "25d77305a21ab36323c1bd975e0878db5ad6f8a4",
+      "commit": "8ea569c107732df616cba3bd496b0e4a771a82b0",
       "profiles": [
         "events",
         "cards"
@@ -25934,7 +25934,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 21857,
+          "bytes": 21628,
           "columns": [
             "event_id",
             "rank",
@@ -26147,7 +26147,7 @@
     },
     {
       "month": "2014-04",
-      "commit": "5f3e367ea41df02b0ec1991168e3a80c2830c4f7",
+      "commit": "12ec7d8bec0a5cd3826ceed68bc142d67c285180",
       "profiles": [
         "events",
         "cards"
@@ -26198,7 +26198,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 23993,
+          "bytes": 23734,
           "columns": [
             "event_id",
             "rank",
@@ -26411,7 +26411,7 @@
     },
     {
       "month": "2014-05",
-      "commit": "ff4cd90c16a64c4737d46ec900ffafffdf3d5ce6",
+      "commit": "47c2b8c2c2b1f93b78634b512b5fdfe211f5ee08",
       "profiles": [
         "events",
         "cards"
@@ -26462,7 +26462,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 16346,
+          "bytes": 16100,
           "columns": [
             "event_id",
             "rank",
@@ -26675,7 +26675,7 @@
     },
     {
       "month": "2014-06",
-      "commit": "8b9a9f1944161b398bb79d8e9717878661351b14",
+      "commit": "ccaa4efca8fab48ffb972a54183f3c1e05ca84c2",
       "profiles": [
         "events",
         "cards"
@@ -26726,7 +26726,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 14093,
+          "bytes": 13915,
           "columns": [
             "event_id",
             "rank",
@@ -26939,7 +26939,7 @@
     },
     {
       "month": "2014-07",
-      "commit": "6f4ef7fcc379092c140494b33e85d139814976ce",
+      "commit": "e8054947f9bda49dbc303748005a7e57609d029e",
       "profiles": [
         "events",
         "cards"
@@ -26990,7 +26990,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 11040,
+          "bytes": 10917,
           "columns": [
             "event_id",
             "rank",
@@ -27203,7 +27203,7 @@
     },
     {
       "month": "2014-08",
-      "commit": "606e36a2acb027e60355c987433cbb97da29806d",
+      "commit": "c76f0490235c08230ad81bdbc8a520e085002d14",
       "profiles": [
         "events",
         "cards"
@@ -27254,7 +27254,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 17125,
+          "bytes": 17092,
           "columns": [
             "event_id",
             "rank",
@@ -27467,7 +27467,7 @@
     },
     {
       "month": "2014-09",
-      "commit": "6930d3121dd78dd362fe622a82bc9ff38473b7a2",
+      "commit": "bb0587ead73a563d773745df29b937c2d10192f9",
       "profiles": [
         "events",
         "cards"
@@ -27518,7 +27518,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 11826,
+          "bytes": 11657,
           "columns": [
             "event_id",
             "rank",
@@ -27731,7 +27731,7 @@
     },
     {
       "month": "2014-10",
-      "commit": "8467186f3817284eb6a20311d6dd4ec365cdb587",
+      "commit": "dbdd35d7d08ddeea83ddc0c9876a68ae047484da",
       "profiles": [
         "events"
       ],
@@ -27781,7 +27781,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 9820,
+          "bytes": 9814,
           "columns": [
             "event_id",
             "rank",
@@ -27819,7 +27819,7 @@
     },
     {
       "month": "2014-11",
-      "commit": "99722130293db7c6dc244f03c7310e27e9beae92",
+      "commit": "db631ddb833b777871a9530ec74a3f459ff4e8d5",
       "profiles": [
         "events",
         "cards"
@@ -27870,7 +27870,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 15095,
+          "bytes": 15229,
           "columns": [
             "event_id",
             "rank",
@@ -28083,7 +28083,7 @@
     },
     {
       "month": "2014-12",
-      "commit": "069ae885964001e0ea81ba0022766456472f426f",
+      "commit": "ec50978fe6d0c9b029bc7528786d35f49b919db4",
       "profiles": [
         "events"
       ],
@@ -28133,7 +28133,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 11604,
+          "bytes": 11617,
           "columns": [
             "event_id",
             "rank",
@@ -28171,7 +28171,7 @@
     },
     {
       "month": "2015-01",
-      "commit": "140a122f0426b41d1cc97576cd77f03cd76b8a26",
+      "commit": "76426f500f3ae4800d5ebed1102d6c835394f3fd",
       "profiles": [
         "events",
         "cards"
@@ -28222,7 +28222,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 10586,
+          "bytes": 10584,
           "columns": [
             "event_id",
             "rank",
@@ -28435,7 +28435,7 @@
     },
     {
       "month": "2015-02",
-      "commit": "bfc68773960b8caace0abee8a606bb8a384e0206",
+      "commit": "a73dd0fc30b874411f8e4f485cd6b524ebd5ae2f",
       "profiles": [
         "events"
       ],
@@ -28485,7 +28485,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 11198,
+          "bytes": 11177,
           "columns": [
             "event_id",
             "rank",
@@ -28500,7 +28500,7 @@
         {
           "name": "archetypes",
           "file": "archetypes.dump.gz",
-          "bytes": 1753,
+          "bytes": 1734,
           "columns": [
             "id",
             "deck_id",
@@ -28523,7 +28523,7 @@
     },
     {
       "month": "2015-03",
-      "commit": "24ea40cbeaa1a1ebbf0f3b08d3865732e90caf1d",
+      "commit": "86091ec7efd346b3ef91f47c12ad3b7e4488a277",
       "profiles": [
         "events",
         "cards"
@@ -28574,7 +28574,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 26279,
+          "bytes": 25982,
           "columns": [
             "event_id",
             "rank",
@@ -28787,7 +28787,7 @@
     },
     {
       "month": "2015-04",
-      "commit": "7114b7a329b91c692bfb751f8091d2cebda21bca",
+      "commit": "7d3911ffc1c6e8a77ea250167656cda1f4fef02e",
       "profiles": [
         "events"
       ],
@@ -28837,7 +28837,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 16233,
+          "bytes": 16315,
           "columns": [
             "event_id",
             "rank",
@@ -28875,7 +28875,7 @@
     },
     {
       "month": "2015-05",
-      "commit": "8b5367a4649de372a5c2a97e8d0e0b0203a9e1d4",
+      "commit": "efe0b18e32446d0a50b4ca491cd696703f2fef2a",
       "profiles": [
         "events",
         "cards"
@@ -28926,7 +28926,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 16584,
+          "bytes": 16686,
           "columns": [
             "event_id",
             "rank",
@@ -29139,7 +29139,7 @@
     },
     {
       "month": "2015-06",
-      "commit": "1a3a288d76939b92c5a00ffdbc610b13d1ccc898",
+      "commit": "c4bbf78428e4943c8902ff88f0defe2245dcc55a",
       "profiles": [
         "events"
       ],
@@ -29189,7 +29189,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 20991,
+          "bytes": 21046,
           "columns": [
             "event_id",
             "rank",
@@ -29227,7 +29227,7 @@
     },
     {
       "month": "2015-07",
-      "commit": "7944b8c7dc2f2847b27b1a736d5f23a7e2cb0181",
+      "commit": "de4b873263ef5f5f39f1ae18bfc8320a27e48859",
       "profiles": [
         "events",
         "cards"
@@ -29278,7 +29278,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 8449,
+          "bytes": 8494,
           "columns": [
             "event_id",
             "rank",
@@ -29491,7 +29491,7 @@
     },
     {
       "month": "2015-08",
-      "commit": "39e3e83e68add2ecf2688d598f8269ec05c5e9f3",
+      "commit": "cc46cb6a9709e9457577c8dd9ffa9b3dfab95c71",
       "profiles": [
         "events",
         "cards"
@@ -29542,7 +29542,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 15504,
+          "bytes": 15483,
           "columns": [
             "event_id",
             "rank",
@@ -29755,7 +29755,7 @@
     },
     {
       "month": "2015-09",
-      "commit": "93eec87948566431a857b53236707370db8c6c92",
+      "commit": "2b7afb3dbd158f2bd38c9c4be7ed678464fc0dde",
       "profiles": [
         "events"
       ],
@@ -29805,7 +29805,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 5859,
+          "bytes": 5862,
           "columns": [
             "event_id",
             "rank",
@@ -29843,7 +29843,7 @@
     },
     {
       "month": "2015-10",
-      "commit": "137fae4eee3435f1cc16196db1a0e5805af10171",
+      "commit": "4048c016c04fb36d25480c41f50155726c21924d",
       "profiles": [
         "events",
         "cards"
@@ -29894,7 +29894,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 6135,
+          "bytes": 6136,
           "columns": [
             "event_id",
             "rank",
@@ -30107,7 +30107,7 @@
     },
     {
       "month": "2015-11",
-      "commit": "abd1bf0a92ec70d3ef5263f476c7d90dc325e158",
+      "commit": "6e780a83e04fb53cfd179e8c99f8c1194f949799",
       "profiles": [
         "events",
         "cards"
@@ -30158,7 +30158,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 176067,
+          "bytes": 175795,
           "columns": [
             "event_id",
             "rank",
@@ -30371,7 +30371,7 @@
     },
     {
       "month": "2015-12",
-      "commit": "cf629a547741e24f195bcb7fa7899b885b1e5e08",
+      "commit": "2bdad16fbe4b4209b8a2d7610b29a7b02a58afca",
       "profiles": [
         "events"
       ],
@@ -30421,7 +30421,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 133479,
+          "bytes": 133127,
           "columns": [
             "event_id",
             "rank",
@@ -30459,7 +30459,7 @@
     },
     {
       "month": "2016-01",
-      "commit": "2320493954615f89da9e1ade8c51e4f5e0d7666b",
+      "commit": "7734fab28656201c1fe925e48d87217d6bee0c20",
       "profiles": [
         "events",
         "cards"
@@ -30510,7 +30510,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 108862,
+          "bytes": 108986,
           "columns": [
             "event_id",
             "rank",
@@ -30723,7 +30723,7 @@
     },
     {
       "month": "2016-02",
-      "commit": "294191789d86cba435989ce6fb4e2df9ce99a2fa",
+      "commit": "8eccd1bc2c42a1abe2c0ca6868a576f1f3a5d44b",
       "profiles": [
         "events"
       ],
@@ -30773,7 +30773,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 107944,
+          "bytes": 107444,
           "columns": [
             "event_id",
             "rank",
@@ -30811,7 +30811,7 @@
     },
     {
       "month": "2016-03",
-      "commit": "b97d2b87e8e2125938f06450688c977b857b0e04",
+      "commit": "cce2e60180d9a1910829a7ba5df2b4423554a2c3",
       "profiles": [
         "events"
       ],
@@ -30861,7 +30861,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 96691,
+          "bytes": 97241,
           "columns": [
             "event_id",
             "rank",
@@ -30899,7 +30899,7 @@
     },
     {
       "month": "2016-04",
-      "commit": "e332d1f8b67987c06331c568566ce3577549ff68",
+      "commit": "881b688b1155db11e5103a1d4cc5cb44ebd39830",
       "profiles": [
         "events",
         "cards"
@@ -30950,7 +30950,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 37876,
+          "bytes": 37897,
           "columns": [
             "event_id",
             "rank",
@@ -31163,7 +31163,7 @@
     },
     {
       "month": "2016-05",
-      "commit": "e6e93a9883bf976a175d18fe1636d64004f792e1",
+      "commit": "1f2c9fc5b8076419e5a11c0e9486a18be6581c84",
       "profiles": [
         "events"
       ],
@@ -31213,7 +31213,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 59015,
+          "bytes": 58539,
           "columns": [
             "event_id",
             "rank",
@@ -31251,7 +31251,7 @@
     },
     {
       "month": "2016-06",
-      "commit": "9bed766e0029de562505ea9571f26c595a1ed11a",
+      "commit": "665d9e5c4f8380e58c310f12a961d7487c02e24a",
       "profiles": [
         "events",
         "cards"
@@ -31302,7 +31302,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 54491,
+          "bytes": 54070,
           "columns": [
             "event_id",
             "rank",
@@ -31515,7 +31515,7 @@
     },
     {
       "month": "2016-07",
-      "commit": "2e08c81b7e4cba6434ee6b61ad695a8d0d1d759f",
+      "commit": "f3b29a31c6b7c46448c43643e0c11b6970a151e2",
       "profiles": [
         "events",
         "cards"
@@ -31566,7 +31566,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 34162,
+          "bytes": 34009,
           "columns": [
             "event_id",
             "rank",
@@ -31779,7 +31779,7 @@
     },
     {
       "month": "2016-08",
-      "commit": "c744f62c78a26a6cbd0d6bb701c5ccb2b59213e5",
+      "commit": "17b954af9ef2d4b0a561d0103291d052a6449a44",
       "profiles": [
         "events",
         "cards"
@@ -31830,7 +31830,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 27522,
+          "bytes": 27976,
           "columns": [
             "event_id",
             "rank",
@@ -32043,7 +32043,7 @@
     },
     {
       "month": "2016-09",
-      "commit": "4baba9693bf2db9137430279fe46e2a73cc2d0ef",
+      "commit": "dbe73d0e2240a893060f6cc566edd501054049d6",
       "profiles": [
         "events",
         "cards"
@@ -32094,7 +32094,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 34065,
+          "bytes": 33870,
           "columns": [
             "event_id",
             "rank",
@@ -32307,7 +32307,7 @@
     },
     {
       "month": "2016-10",
-      "commit": "7ffdd4358844f8107261fdac2b448b89a3134593",
+      "commit": "c1c7d23a1994865cd423067e3e5fe29bdcaf9c50",
       "profiles": [
         "events"
       ],
@@ -32357,7 +32357,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 29541,
+          "bytes": 29878,
           "columns": [
             "event_id",
             "rank",
@@ -32395,7 +32395,7 @@
     },
     {
       "month": "2016-11",
-      "commit": "093fb656ec679f573b7c70203d657c991d362da2",
+      "commit": "90c4cf49bddaab8b630215cb05c93cef7dd4f191",
       "profiles": [
         "events",
         "cards"
@@ -32446,7 +32446,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 50969,
+          "bytes": 51350,
           "columns": [
             "event_id",
             "rank",
@@ -32659,7 +32659,7 @@
     },
     {
       "month": "2016-12",
-      "commit": "25a77376c054a3dd587200413f7ad1f72045c5f2",
+      "commit": "9f1fb9ba15b1c261a4cf593116cdc078e4244d6c",
       "profiles": [
         "events"
       ],
@@ -32709,7 +32709,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 43455,
+          "bytes": 43376,
           "columns": [
             "event_id",
             "rank",
@@ -32747,7 +32747,7 @@
     },
     {
       "month": "2017-01",
-      "commit": "3e21f61beb652ad1742146a85ef212be777fe2db",
+      "commit": "936d3ffb2cc3f5b46f20b405499b6514b8ef8efc",
       "profiles": [
         "events",
         "cards"
@@ -32798,7 +32798,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 21988,
+          "bytes": 21998,
           "columns": [
             "event_id",
             "rank",
@@ -33011,7 +33011,7 @@
     },
     {
       "month": "2017-02",
-      "commit": "3bab70b42fd0a2b60435625b36f793b8be3b4602",
+      "commit": "f91c77ec746e4fcb8461d18a028af485607f5cde",
       "profiles": [
         "events"
       ],
@@ -33061,7 +33061,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 40690,
+          "bytes": 40457,
           "columns": [
             "event_id",
             "rank",
@@ -33099,7 +33099,7 @@
     },
     {
       "month": "2017-03",
-      "commit": "f32baa3c37157b6a7e9c27d6edd32e67825e8065",
+      "commit": "a254499f7c30b93983870a5939ff4f68a31e4af0",
       "profiles": [
         "events",
         "cards"
@@ -33150,7 +33150,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 47440,
+          "bytes": 47347,
           "columns": [
             "event_id",
             "rank",
@@ -33363,7 +33363,7 @@
     },
     {
       "month": "2017-04",
-      "commit": "353cd2f5cf0a9cbde909c90e6f725bc56365e56a",
+      "commit": "aedbe6ba60fb8c02b27195aa32f38843f3b045b6",
       "profiles": [
         "events",
         "cards"
@@ -33414,7 +33414,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 32897,
+          "bytes": 33072,
           "columns": [
             "event_id",
             "rank",
@@ -33627,7 +33627,7 @@
     },
     {
       "month": "2017-05",
-      "commit": "2a171e9a66fb94bdc919ed022800f2ed1a15aab8",
+      "commit": "9a33d3d9fbb3b11c051124017b46a745ab1ee22f",
       "profiles": [
         "events",
         "cards"
@@ -33678,7 +33678,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 55411,
+          "bytes": 55144,
           "columns": [
             "event_id",
             "rank",
@@ -33891,7 +33891,7 @@
     },
     {
       "month": "2017-06",
-      "commit": "9f336a472c29e55a41c2392e438dc58c50cdc672",
+      "commit": "26c5493237215d8c2973f13ba305df7a3cc83afe",
       "profiles": [
         "events"
       ],
@@ -33941,7 +33941,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 49963,
+          "bytes": 49168,
           "columns": [
             "event_id",
             "rank",
@@ -33979,7 +33979,7 @@
     },
     {
       "month": "2017-07",
-      "commit": "5a33904535e1b83564de3ee4abfd64b4a40f3074",
+      "commit": "be0e4a4b666155a970e15241698bba129cefe38c",
       "profiles": [
         "events",
         "cards"
@@ -34030,7 +34030,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 55736,
+          "bytes": 54827,
           "columns": [
             "event_id",
             "rank",
@@ -34243,7 +34243,7 @@
     },
     {
       "month": "2017-08",
-      "commit": "65deb80b7eb9799009252b94bf5fb77ee6f735bd",
+      "commit": "4edc8761a0185a566a9f216866345dfb84c71bff",
       "profiles": [
         "events",
         "cards"
@@ -34294,7 +34294,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 47499,
+          "bytes": 47122,
           "columns": [
             "event_id",
             "rank",
@@ -34507,7 +34507,7 @@
     },
     {
       "month": "2017-09",
-      "commit": "b788043b588b53c0536c3b4aeac4c9fa78ebc7f7",
+      "commit": "e76b70df17e82c81188fa16671c80977be703932",
       "profiles": [
         "events",
         "cards"
@@ -34558,7 +34558,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 41715,
+          "bytes": 41754,
           "columns": [
             "event_id",
             "rank",
@@ -34771,7 +34771,7 @@
     },
     {
       "month": "2017-10",
-      "commit": "d943623a4d3d8d6eaeee0a18428ceceb3b12878b",
+      "commit": "8ad783d0b0eb31e62706bbf79b1c33780af3a752",
       "profiles": [
         "events"
       ],
@@ -34821,7 +34821,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 41092,
+          "bytes": 40990,
           "columns": [
             "event_id",
             "rank",
@@ -34859,7 +34859,7 @@
     },
     {
       "month": "2017-11",
-      "commit": "30514243fc8d00d562dbd741d328d8453643e550",
+      "commit": "24992b10383dc9ebb1e66d065979c6d430e90496",
       "profiles": [
         "events",
         "cards"
@@ -34910,7 +34910,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 51013,
+          "bytes": 50756,
           "columns": [
             "event_id",
             "rank",
@@ -35123,7 +35123,7 @@
     },
     {
       "month": "2017-12",
-      "commit": "d0d330f8b57609277f3b409307832bc4f4940d36",
+      "commit": "3bf7acf7afc13b0b101cb28ec562ee5dd2c94ea0",
       "profiles": [
         "events",
         "cards"
@@ -35174,7 +35174,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 56215,
+          "bytes": 56087,
           "columns": [
             "event_id",
             "rank",
@@ -35387,7 +35387,7 @@
     },
     {
       "month": "2018-01",
-      "commit": "08197c0dc7e81d560d96892f246b42c485bf93b7",
+      "commit": "a698b648c53b636c5e1779b848b9f439358ee7f6",
       "profiles": [
         "events",
         "cards"
@@ -35438,7 +35438,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 37226,
+          "bytes": 37534,
           "columns": [
             "event_id",
             "rank",
@@ -35651,7 +35651,7 @@
     },
     {
       "month": "2018-02",
-      "commit": "b5656ed3f0d798eac20c2112451cca839f8021af",
+      "commit": "766877724658077a5737a59ce99aa37c8c843c33",
       "profiles": [
         "events"
       ],
@@ -35701,7 +35701,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 46780,
+          "bytes": 45806,
           "columns": [
             "event_id",
             "rank",
@@ -35739,7 +35739,7 @@
     },
     {
       "month": "2018-03",
-      "commit": "61cdfee7231507b1f5815eeefffe71a799cfed88",
+      "commit": "9e515884dfa7e49b0b175620659f24b64656e378",
       "profiles": [
         "events",
         "cards"
@@ -35790,7 +35790,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 51743,
+          "bytes": 52331,
           "columns": [
             "event_id",
             "rank",
@@ -36003,7 +36003,7 @@
     },
     {
       "month": "2018-04",
-      "commit": "bdbc17e1ce465235fb76a4f1783b0e25bbfbc17d",
+      "commit": "06753aacfd9b8e0abbb4ec86749ec2154c6a799c",
       "profiles": [
         "events",
         "cards"
@@ -36054,7 +36054,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 35096,
+          "bytes": 35024,
           "columns": [
             "event_id",
             "rank",
@@ -36267,7 +36267,7 @@
     },
     {
       "month": "2018-05",
-      "commit": "061166d3da687339065f5152d8588fac7387cb79",
+      "commit": "df79e32ce2757f12d3bffdbce31b6d80c8c6d5de",
       "profiles": [
         "events"
       ],
@@ -36317,7 +36317,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 45290,
+          "bytes": 45378,
           "columns": [
             "event_id",
             "rank",
@@ -36355,7 +36355,7 @@
     },
     {
       "month": "2018-06",
-      "commit": "7504cae206979570fdd70b0c1542b36cdb31cbc7",
+      "commit": "56ebfd1abf5739fff11ccdd614095b5350babee7",
       "profiles": [
         "events",
         "cards"
@@ -36406,7 +36406,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 39161,
+          "bytes": 38890,
           "columns": [
             "event_id",
             "rank",
@@ -36619,7 +36619,7 @@
     },
     {
       "month": "2018-07",
-      "commit": "3f7c68d166b312ce7c4972ceea2f8567ea0e380d",
+      "commit": "49fec701dbc4114446913935a3844d9480ff1c4b",
       "profiles": [
         "events",
         "cards"
@@ -36670,7 +36670,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 43728,
+          "bytes": 43412,
           "columns": [
             "event_id",
             "rank",
@@ -36883,7 +36883,7 @@
     },
     {
       "month": "2018-08",
-      "commit": "5124d1727aa3905583a8426c0a5e4e8e27eb0826",
+      "commit": "38fcd67f280a69e825acd86d47127e922a01eb14",
       "profiles": [
         "events",
         "cards"
@@ -36934,7 +36934,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 41954,
+          "bytes": 42103,
           "columns": [
             "event_id",
             "rank",
@@ -37147,7 +37147,7 @@
     },
     {
       "month": "2018-09",
-      "commit": "b540b5a3af30854fde1b229f99710ef8edf9d59f",
+      "commit": "a64d1819a354fb45abf6f557949002771fff580e",
       "profiles": [
         "events",
         "cards"
@@ -37198,7 +37198,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 61486,
+          "bytes": 61204,
           "columns": [
             "event_id",
             "rank",
@@ -37411,7 +37411,7 @@
     },
     {
       "month": "2018-10",
-      "commit": "0d7308ba15840338de274e54171f91c303c089d8",
+      "commit": "e2933e6956d3495a9429b3ea3507468d25254ff6",
       "profiles": [
         "events"
       ],
@@ -37461,7 +37461,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 37284,
+          "bytes": 36833,
           "columns": [
             "event_id",
             "rank",
@@ -37499,7 +37499,7 @@
     },
     {
       "month": "2018-11",
-      "commit": "a2dc72665fb7bdee64972e08982aff1dcdb1e6da",
+      "commit": "989677f16ba0885b5b907746d46d466d2d2c9d0f",
       "profiles": [
         "events",
         "cards"
@@ -37550,7 +37550,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 45482,
+          "bytes": 45570,
           "columns": [
             "event_id",
             "rank",
@@ -37763,7 +37763,7 @@
     },
     {
       "month": "2018-12",
-      "commit": "9d569d0c03a6ab841f766aceff3f8bcfc48375a3",
+      "commit": "3d93eaf26f035da3151b443c4504a2b99362b535",
       "profiles": [
         "events",
         "cards"
@@ -37814,7 +37814,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 50175,
+          "bytes": 50164,
           "columns": [
             "event_id",
             "rank",
@@ -38027,7 +38027,7 @@
     },
     {
       "month": "2019-01",
-      "commit": "8fd6b10a50de7b5d0d099e0a9956d7c071d198bc",
+      "commit": "2889cb48032b8c3c901b8731a4ccb2b063b84823",
       "profiles": [
         "events",
         "cards"
@@ -38078,7 +38078,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 29029,
+          "bytes": 29131,
           "columns": [
             "event_id",
             "rank",
@@ -38291,7 +38291,7 @@
     },
     {
       "month": "2019-02",
-      "commit": "9955a820c7b43e28d70aabe936a0b8bc29a2b1e6",
+      "commit": "db5230063711061947e32f5abb545b27564cd680",
       "profiles": [
         "events"
       ],
@@ -38341,7 +38341,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 32636,
+          "bytes": 32683,
           "columns": [
             "event_id",
             "rank",
@@ -38379,7 +38379,7 @@
     },
     {
       "month": "2019-03",
-      "commit": "f957d710fd6e62e55351e6d56537fac9d51e63d9",
+      "commit": "fa833202edcc23efb52377f03d787597d02859c8",
       "profiles": [
         "events"
       ],
@@ -38429,7 +38429,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 39899,
+          "bytes": 39653,
           "columns": [
             "event_id",
             "rank",
@@ -38467,7 +38467,7 @@
     },
     {
       "month": "2019-04",
-      "commit": "7c5b5b24d6baa006f235f0bb5c66b6f4f543c7c8",
+      "commit": "42bfb9969c66f72f0713ef239f0de7aefc7dd63f",
       "profiles": [
         "events"
       ],
@@ -38517,7 +38517,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 31186,
+          "bytes": 30961,
           "columns": [
             "event_id",
             "rank",
@@ -38555,7 +38555,7 @@
     },
     {
       "month": "2019-05",
-      "commit": "dbf09a86e4e4b7560b6c0c357088c94833f794a9",
+      "commit": "a47c4fcfe6edfd35c50231c33d68a6b35fd57a32",
       "profiles": [
         "events",
         "cards"
@@ -38606,7 +38606,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 28293,
+          "bytes": 28317,
           "columns": [
             "event_id",
             "rank",
@@ -38819,7 +38819,7 @@
     },
     {
       "month": "2019-06",
-      "commit": "6d3f6db5b3183bcb3b8138ac316ea4e67cd80c58",
+      "commit": "35142225859a1778980a3ab905d275508cdb95ba",
       "profiles": [
         "events",
         "cards"
@@ -38870,7 +38870,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 37921,
+          "bytes": 37825,
           "columns": [
             "event_id",
             "rank",
@@ -39083,7 +39083,7 @@
     },
     {
       "month": "2019-07",
-      "commit": "23398dc4c973314c748a534e30bee0ec4dcc99e4",
+      "commit": "1227d1732ee8fc4ff867d900c5a9b73146283b40",
       "profiles": [
         "events",
         "cards"
@@ -39134,7 +39134,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 40269,
+          "bytes": 40151,
           "columns": [
             "event_id",
             "rank",
@@ -39347,7 +39347,7 @@
     },
     {
       "month": "2019-08",
-      "commit": "8329b8affa6c77fb901220da02fe731062814d50",
+      "commit": "91e06d48d84e96a876ec967d516a04a8436af34c",
       "profiles": [
         "events",
         "cards"
@@ -39398,7 +39398,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 43178,
+          "bytes": 43176,
           "columns": [
             "event_id",
             "rank",
@@ -39611,7 +39611,7 @@
     },
     {
       "month": "2019-09",
-      "commit": "16cd36d53626d4b3c95b997058bc9196639028b3",
+      "commit": "e4618c2d3455146ecc35abc1008340ec98098efd",
       "profiles": [
         "events"
       ],
@@ -39661,7 +39661,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 54486,
+          "bytes": 54376,
           "columns": [
             "event_id",
             "rank",
@@ -39699,7 +39699,7 @@
     },
     {
       "month": "2019-10",
-      "commit": "137686054ab60ff3003e316812cac5fed97398b4",
+      "commit": "5c784345d1710521899a6d72640dd3d431c60840",
       "profiles": [
         "events",
         "cards"
@@ -39750,7 +39750,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 48681,
+          "bytes": 47781,
           "columns": [
             "event_id",
             "rank",
@@ -39963,7 +39963,7 @@
     },
     {
       "month": "2019-11",
-      "commit": "b093dfda27802250c46a9c26eeeb74e655547a2c",
+      "commit": "afbca08a92e1518cbc730459a98b7f8438bb7c5a",
       "profiles": [
         "events",
         "cards"
@@ -40014,7 +40014,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 100329,
+          "bytes": 100265,
           "columns": [
             "event_id",
             "rank",
@@ -40227,7 +40227,7 @@
     },
     {
       "month": "2019-12",
-      "commit": "a5b437a8bc8894fa9cc77ca36a1b388133373ab3",
+      "commit": "603596cbd78122f0bf70882c4fefd7f43c73515f",
       "profiles": [
         "events",
         "cards"
@@ -40278,7 +40278,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 92722,
+          "bytes": 92478,
           "columns": [
             "event_id",
             "rank",
@@ -40491,7 +40491,7 @@
     },
     {
       "month": "2020-01",
-      "commit": "6705e1b573da2cdb5ff307beb62ec976187d94ce",
+      "commit": "59fc3f8e03299e9473a593b81a565df7d591d2cb",
       "profiles": [
         "events",
         "cards"
@@ -40542,7 +40542,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 92543,
+          "bytes": 92537,
           "columns": [
             "event_id",
             "rank",
@@ -40755,7 +40755,7 @@
     },
     {
       "month": "2020-02",
-      "commit": "9cf22ec886e58438e60f74d6d00c3eb247197270",
+      "commit": "a8fa060a6b920fa3ace21626ede90b34b51ab728",
       "profiles": [
         "events",
         "cards"
@@ -40806,7 +40806,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 85056,
+          "bytes": 84500,
           "columns": [
             "event_id",
             "rank",
@@ -41019,7 +41019,7 @@
     },
     {
       "month": "2020-03",
-      "commit": "11ef382358bbdc4be6e65a4afeb9bfd75e305e0a",
+      "commit": "29aca5fd1bfe94696ddcf14f8236427fc05c0df0",
       "profiles": [
         "events"
       ],
@@ -41069,7 +41069,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 197683,
+          "bytes": 199127,
           "columns": [
             "event_id",
             "rank",
@@ -41107,7 +41107,7 @@
     },
     {
       "month": "2020-04",
-      "commit": "6386e10ce7b544e968e2e9e6c4da4abaaf1186b0",
+      "commit": "16439c01556e2b9618d0b3ae4adaeca38421487b",
       "profiles": [
         "events",
         "cards"
@@ -41158,7 +41158,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 200263,
+          "bytes": 199962,
           "columns": [
             "event_id",
             "rank",
@@ -41371,7 +41371,7 @@
     },
     {
       "month": "2020-05",
-      "commit": "e395a7c21f0c731fc4fb75d3ff8689afe3640614",
+      "commit": "5cac1985bc34f5dd979971cc98321a75ff7efbbd",
       "profiles": [
         "events",
         "cards"
@@ -41422,7 +41422,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 170340,
+          "bytes": 170829,
           "columns": [
             "event_id",
             "rank",
@@ -41635,7 +41635,7 @@
     },
     {
       "month": "2020-06",
-      "commit": "eeb9269e4392ab3e54c92bc7ebc5f96f8669816f",
+      "commit": "450c635fb63c10633b6a01485ad864486edd65c1",
       "profiles": [
         "events"
       ],
@@ -41685,7 +41685,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 79527,
+          "bytes": 79402,
           "columns": [
             "event_id",
             "rank",
@@ -41723,7 +41723,7 @@
     },
     {
       "month": "2020-07",
-      "commit": "19800063e8bdef468567419dc90c509e041029dc",
+      "commit": "4539c1f684daad31a418c3c3f52b14cf9392153a",
       "profiles": [
         "events",
         "cards"
@@ -41774,7 +41774,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 102689,
+          "bytes": 103045,
           "columns": [
             "event_id",
             "rank",
@@ -41987,7 +41987,7 @@
     },
     {
       "month": "2020-08",
-      "commit": "8197e649ab44ccb1c5f2bb627f9078327137994b",
+      "commit": "2d99e7cfcb78655297156ad341dcf12643fc3543",
       "profiles": [
         "events",
         "cards"
@@ -42038,7 +42038,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 119636,
+          "bytes": 120028,
           "columns": [
             "event_id",
             "rank",
@@ -42251,7 +42251,7 @@
     },
     {
       "month": "2020-09",
-      "commit": "3616e8a1132e0b95984683f39f79bb527f97cc48",
+      "commit": "b93a094dfb3145d2ffa94f57eacda43dd3c3b767",
       "profiles": [
         "events",
         "cards"
@@ -42302,7 +42302,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 86413,
+          "bytes": 87302,
           "columns": [
             "event_id",
             "rank",
@@ -42515,7 +42515,7 @@
     },
     {
       "month": "2020-10",
-      "commit": "cf89c7bb5b1103b80bff80c4f383860e3e737564",
+      "commit": "31f1ae23f82171abba373c2a0c41cd4fa156cdbe",
       "profiles": [
         "events"
       ],
@@ -42565,7 +42565,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 98617,
+          "bytes": 98030,
           "columns": [
             "event_id",
             "rank",
@@ -42603,7 +42603,7 @@
     },
     {
       "month": "2020-11",
-      "commit": "064673f3ab66da369ff8e4d69e804058dec21e27",
+      "commit": "05773df5fe1975d93d445b7c044564bf4aea35cf",
       "profiles": [
         "events",
         "cards"
@@ -42654,7 +42654,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 114684,
+          "bytes": 114606,
           "columns": [
             "event_id",
             "rank",
@@ -42867,7 +42867,7 @@
     },
     {
       "month": "2020-12",
-      "commit": "f4b075469ae19285bcc8a20747506a9dcf78bb04",
+      "commit": "9f8bb90976ed7599ffbd3eea1ecf3070f915635f",
       "profiles": [
         "events"
       ],
@@ -42917,7 +42917,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 112513,
+          "bytes": 112403,
           "columns": [
             "event_id",
             "rank",
@@ -42955,7 +42955,7 @@
     },
     {
       "month": "2021-01",
-      "commit": "09be88cbd125f74651713469134b9b8a8f847185",
+      "commit": "f1a76cb4a450ff6fefab9414a8a94e5f13ada1b1",
       "profiles": [
         "events"
       ],
@@ -43005,7 +43005,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 149351,
+          "bytes": 149093,
           "columns": [
             "event_id",
             "rank",
@@ -43043,7 +43043,7 @@
     },
     {
       "month": "2021-02",
-      "commit": "a9a6b86081dd1b68ee912845f0121e7ef6febed9",
+      "commit": "625668498167619c67508e6e40e55f14aa3060f7",
       "profiles": [
         "events",
         "cards"
@@ -43094,7 +43094,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 87756,
+          "bytes": 87763,
           "columns": [
             "event_id",
             "rank",
@@ -43307,7 +43307,7 @@
     },
     {
       "month": "2021-03",
-      "commit": "69ea870efbace0909617b2b402ccfb7fd289a965",
+      "commit": "0539c31b585c0f2485572534e49062275586300f",
       "profiles": [
         "events",
         "cards"
@@ -43358,7 +43358,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 116875,
+          "bytes": 116891,
           "columns": [
             "event_id",
             "rank",
@@ -43571,7 +43571,7 @@
     },
     {
       "month": "2021-04",
-      "commit": "58683c7e33b09c394d58b1549ea2f2abea9a9653",
+      "commit": "a631383a46619c134d87ad909d3f311a373796f7",
       "profiles": [
         "events",
         "cards"
@@ -43622,7 +43622,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 128676,
+          "bytes": 128756,
           "columns": [
             "event_id",
             "rank",
@@ -43835,7 +43835,7 @@
     },
     {
       "month": "2021-05",
-      "commit": "ef32192d78f8d6369080481036786603c64f37fb",
+      "commit": "f26947f13f8cbca990f09b2a9e3df824fdab5cf1",
       "profiles": [
         "events"
       ],
@@ -43885,7 +43885,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 107202,
+          "bytes": 107442,
           "columns": [
             "event_id",
             "rank",
@@ -43923,7 +43923,7 @@
     },
     {
       "month": "2021-06",
-      "commit": "4b70b7b12fc9b693386d672347464ef92bbea9d2",
+      "commit": "72e72365e607761fdbc208a4a028f7d57e2dda9e",
       "profiles": [
         "events",
         "cards"
@@ -43974,7 +43974,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 70466,
+          "bytes": 71156,
           "columns": [
             "event_id",
             "rank",
@@ -44187,7 +44187,7 @@
     },
     {
       "month": "2021-07",
-      "commit": "9a322655b12a1e958b4917f7240a456ab2deedc7",
+      "commit": "0686f39f23e31b824f63a0ae38bcc975c5190778",
       "profiles": [
         "events",
         "cards"
@@ -44238,7 +44238,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 95732,
+          "bytes": 96637,
           "columns": [
             "event_id",
             "rank",
@@ -44451,7 +44451,7 @@
     },
     {
       "month": "2021-08",
-      "commit": "3aa7299ba8ade45d5075b8727860b39429b47bb1",
+      "commit": "bf7bda45f5725e01f0dddce7191db766edd3057f",
       "profiles": [
         "events"
       ],
@@ -44501,7 +44501,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 96087,
+          "bytes": 96026,
           "columns": [
             "event_id",
             "rank",
@@ -44539,7 +44539,7 @@
     },
     {
       "month": "2021-09",
-      "commit": "794a663a3a3f57799d16b3ff7c51f7d7f60e8f5e",
+      "commit": "462eeb3eae438d18f86f7b18d43a43b6e14d38a2",
       "profiles": [
         "events",
         "cards"
@@ -44590,7 +44590,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 73727,
+          "bytes": 73613,
           "columns": [
             "event_id",
             "rank",
@@ -44803,7 +44803,7 @@
     },
     {
       "month": "2021-10",
-      "commit": "b068740bafa9f11e7ba014013a9252572a5be63a",
+      "commit": "066d84bb2203275ccd1eb889e4c4d97367f8f795",
       "profiles": [
         "events"
       ],
@@ -44853,7 +44853,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 83808,
+          "bytes": 83577,
           "columns": [
             "event_id",
             "rank",
@@ -44891,7 +44891,7 @@
     },
     {
       "month": "2021-11",
-      "commit": "b637bdecc3663cd661d062237e2089f94d7e3d11",
+      "commit": "d3334f5926c00d37e1fe7a68ac9c4779fdbdcdee",
       "profiles": [
         "events",
         "cards"
@@ -44942,7 +44942,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 115569,
+          "bytes": 114676,
           "columns": [
             "event_id",
             "rank",
@@ -45155,7 +45155,7 @@
     },
     {
       "month": "2021-12",
-      "commit": "6a88636a10a60d8d6f6b63ffe307576e3b125b41",
+      "commit": "9998ddc1c93524eaebf5d761a26c1a23219f868d",
       "profiles": [
         "events"
       ],
@@ -45205,7 +45205,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 87093,
+          "bytes": 87288,
           "columns": [
             "event_id",
             "rank",
@@ -45243,7 +45243,7 @@
     },
     {
       "month": "2022-01",
-      "commit": "e138661ee149a7eab52f92bb4cbb479a760ec6e1",
+      "commit": "c2bc2245977d92c64a78cafe6ba72f27f92ef2f5",
       "profiles": [
         "events",
         "cards"
@@ -45294,7 +45294,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 122255,
+          "bytes": 122504,
           "columns": [
             "event_id",
             "rank",
@@ -45507,7 +45507,7 @@
     },
     {
       "month": "2022-02",
-      "commit": "6411329ae0a128cea7ca6b08a8f0cbb2735e1c78",
+      "commit": "e45bb7539efb67aadf44f85729cc1032f9e9e370",
       "profiles": [
         "events",
         "cards"
@@ -45558,7 +45558,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 90472,
+          "bytes": 90482,
           "columns": [
             "event_id",
             "rank",
@@ -45771,7 +45771,7 @@
     },
     {
       "month": "2022-03",
-      "commit": "43ed3979004cb92f0ecefa95678e0b40bdd24874",
+      "commit": "36cd5d4689956c715cd95c4d6af2fa05d3f3d817",
       "profiles": [
         "events"
       ],
@@ -45821,7 +45821,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 100957,
+          "bytes": 101798,
           "columns": [
             "event_id",
             "rank",
@@ -45859,7 +45859,7 @@
     },
     {
       "month": "2022-04",
-      "commit": "9d50a4745ff3ab1becbf3301e6b1bdfba94b7f91",
+      "commit": "c097cb3b3bfe328f7d0f72cc9d23bcc1be7f3b0f",
       "profiles": [
         "events",
         "cards"
@@ -45910,7 +45910,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 100599,
+          "bytes": 100346,
           "columns": [
             "event_id",
             "rank",
@@ -46123,7 +46123,7 @@
     },
     {
       "month": "2022-05",
-      "commit": "497cd307fb6a81490e399bc0f0e42d41274e40dc",
+      "commit": "5df95693dc36fbcfd4785edce9e347de65f732d4",
       "profiles": [
         "events"
       ],
@@ -46173,7 +46173,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 85558,
+          "bytes": 85251,
           "columns": [
             "event_id",
             "rank",
@@ -46211,7 +46211,7 @@
     },
     {
       "month": "2022-06",
-      "commit": "3f99b114e22d479a03eaee9462a7e419a32dc8c7",
+      "commit": "bc0c402549fe84a54a73bcc9025daad0260c75be",
       "profiles": [
         "events",
         "cards"
@@ -46262,7 +46262,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 162141,
+          "bytes": 162176,
           "columns": [
             "event_id",
             "rank",
@@ -46475,7 +46475,7 @@
     },
     {
       "month": "2022-07",
-      "commit": "09676e2394140fb7b8879e3cda8e503b02846745",
+      "commit": "1be8a819ffaf8bfacafaef23e6f427a3019b5017",
       "profiles": [
         "events",
         "cards"
@@ -46526,7 +46526,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 117072,
+          "bytes": 117278,
           "columns": [
             "event_id",
             "rank",
@@ -46739,7 +46739,7 @@
     },
     {
       "month": "2022-08",
-      "commit": "a76e7aaa1ad7240dafaf8c5d377070cc721b8a09",
+      "commit": "ace516dece6ed24baa215f65fdbaacb870bed773",
       "profiles": [
         "events"
       ],
@@ -46789,7 +46789,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 107112,
+          "bytes": 106898,
           "columns": [
             "event_id",
             "rank",
@@ -46827,7 +46827,7 @@
     },
     {
       "month": "2022-09",
-      "commit": "b2fc4057e29b4192a3afaac94889545fca414e56",
+      "commit": "95dc0aca8b57d2dad5abbc6d40f34d37d5f80926",
       "profiles": [
         "events",
         "cards"
@@ -46878,7 +46878,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 98823,
+          "bytes": 99218,
           "columns": [
             "event_id",
             "rank",
@@ -47091,7 +47091,7 @@
     },
     {
       "month": "2022-10",
-      "commit": "c97f9aa4bd57d59aee5e5792948c272c946c4362",
+      "commit": "316f9c6988f2d54e4f114210b976a7d3357f9c9c",
       "profiles": [
         "events",
         "cards"
@@ -47142,7 +47142,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 108768,
+          "bytes": 108845,
           "columns": [
             "event_id",
             "rank",
@@ -47355,7 +47355,7 @@
     },
     {
       "month": "2022-11",
-      "commit": "e3a7e5c7583d3e90aec2d11772556df3422ccbe6",
+      "commit": "9d8f682286a35b9d3c6a70fb7a76b82b41b65d80",
       "profiles": [
         "events",
         "cards"
@@ -47406,7 +47406,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 112651,
+          "bytes": 113058,
           "columns": [
             "event_id",
             "rank",
@@ -47619,7 +47619,7 @@
     },
     {
       "month": "2022-12",
-      "commit": "6b083600991d3098f9728e258927f21d1784e3ca",
+      "commit": "34f1b2471800f13005ae1437a95fc887b25643c4",
       "profiles": [
         "events",
         "cards"
@@ -47670,7 +47670,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 139657,
+          "bytes": 139954,
           "columns": [
             "event_id",
             "rank",
@@ -47883,7 +47883,7 @@
     },
     {
       "month": "2023-01",
-      "commit": "56a8f1782bd566a8fbc9e503518f968739fe56e0",
+      "commit": "0e3d2d09365d71559be50f851ea4946499efb7dd",
       "profiles": [
         "events",
         "prices",
@@ -47935,7 +47935,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 125888,
+          "bytes": 125508,
           "columns": [
             "event_id",
             "rank",
@@ -47972,7 +47972,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -47983,7 +47983,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -48000,7 +48000,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 7677027,
+          "bytes": 7676050,
           "columns": [
             "source",
             "price_date",
@@ -48189,7 +48189,7 @@
     },
     {
       "month": "2023-02",
-      "commit": "777a8db02c28feb9525fe81f16b0016fc85aa95a",
+      "commit": "b58a532b364409a66cf1a7faef05020b20d451b4",
       "profiles": [
         "events",
         "prices",
@@ -48241,7 +48241,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 122099,
+          "bytes": 122695,
           "columns": [
             "event_id",
             "rank",
@@ -48278,7 +48278,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -48289,7 +48289,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -48306,7 +48306,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 7089134,
+          "bytes": 7087989,
           "columns": [
             "source",
             "price_date",
@@ -48495,7 +48495,7 @@
     },
     {
       "month": "2023-03",
-      "commit": "6062df180f77a0afa634e25cc19d03390761d190",
+      "commit": "5fe5693ab4cc8ca176a7939bebbbb2acdec68881",
       "profiles": [
         "events",
         "prices"
@@ -48546,7 +48546,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 147069,
+          "bytes": 148245,
           "columns": [
             "event_id",
             "rank",
@@ -48583,7 +48583,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -48594,7 +48594,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -48611,7 +48611,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 7882363,
+          "bytes": 7880469,
           "columns": [
             "source",
             "price_date",
@@ -48625,7 +48625,7 @@
     },
     {
       "month": "2023-04",
-      "commit": "da4855d3d4b5a0f127c452f6ac8583205b99e89e",
+      "commit": "39d15595d7b8537e54e96b57340752d899e6323d",
       "profiles": [
         "events",
         "prices",
@@ -48677,7 +48677,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 133836,
+          "bytes": 133640,
           "columns": [
             "event_id",
             "rank",
@@ -48714,7 +48714,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -48725,7 +48725,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -48742,7 +48742,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 7674421,
+          "bytes": 7672488,
           "columns": [
             "source",
             "price_date",
@@ -48931,7 +48931,7 @@
     },
     {
       "month": "2023-05",
-      "commit": "91f058b49aca56b6a1d02dc434579bcd89a1d3c3",
+      "commit": "aed8d168e0b4aef981cddcbc1d96224feb64c2c5",
       "profiles": [
         "events",
         "prices",
@@ -48983,7 +48983,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 121226,
+          "bytes": 120785,
           "columns": [
             "event_id",
             "rank",
@@ -49020,7 +49020,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -49031,7 +49031,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -49048,7 +49048,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8030389,
+          "bytes": 8027809,
           "columns": [
             "source",
             "price_date",
@@ -49237,7 +49237,7 @@
     },
     {
       "month": "2023-06",
-      "commit": "8e6cb1514acace8f287f2ae139a44de5367ce421",
+      "commit": "6e43cc74446779bcaeb352b759d5d8a38d272f6a",
       "profiles": [
         "events",
         "prices",
@@ -49289,7 +49289,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 155190,
+          "bytes": 154573,
           "columns": [
             "event_id",
             "rank",
@@ -49326,7 +49326,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -49337,7 +49337,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -49354,7 +49354,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 7819669,
+          "bytes": 7817963,
           "columns": [
             "source",
             "price_date",
@@ -49543,7 +49543,7 @@
     },
     {
       "month": "2023-07",
-      "commit": "d4c7a0aa13eac9e3997b160bcd9cbc388120975c",
+      "commit": "929ae620d9719331a9858214444d0a04d5e0c614",
       "profiles": [
         "events",
         "prices",
@@ -49595,7 +49595,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 137515,
+          "bytes": 137276,
           "columns": [
             "event_id",
             "rank",
@@ -49632,7 +49632,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -49643,7 +49643,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -49660,7 +49660,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8108258,
+          "bytes": 8105140,
           "columns": [
             "source",
             "price_date",
@@ -49849,7 +49849,7 @@
     },
     {
       "month": "2023-08",
-      "commit": "fd449d88e199edc9a8d97b374fadbb95b2f6befc",
+      "commit": "42edb0a978a9d7dbf25682c8006dd3fbc87c5102",
       "profiles": [
         "events",
         "prices",
@@ -49901,7 +49901,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 125440,
+          "bytes": 125499,
           "columns": [
             "event_id",
             "rank",
@@ -49938,7 +49938,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -49949,7 +49949,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -49966,7 +49966,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8277190,
+          "bytes": 8274357,
           "columns": [
             "source",
             "price_date",
@@ -50155,7 +50155,7 @@
     },
     {
       "month": "2023-09",
-      "commit": "abbfa83d464272ebaff7c053c4cae9f4838cc985",
+      "commit": "aa03f380b31b93e78621fa05513e85f58ecae8c4",
       "profiles": [
         "events",
         "prices",
@@ -50207,7 +50207,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 129831,
+          "bytes": 129941,
           "columns": [
             "event_id",
             "rank",
@@ -50244,7 +50244,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -50255,7 +50255,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -50272,7 +50272,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8114562,
+          "bytes": 8111265,
           "columns": [
             "source",
             "price_date",
@@ -50461,7 +50461,7 @@
     },
     {
       "month": "2023-10",
-      "commit": "d7e17c765cb43e887f02842b00f91d38b5023599",
+      "commit": "815e358078c96867ea3c46383dacdfa9ac902393",
       "profiles": [
         "events",
         "prices"
@@ -50512,7 +50512,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 133346,
+          "bytes": 132749,
           "columns": [
             "event_id",
             "rank",
@@ -50549,7 +50549,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -50560,7 +50560,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -50577,7 +50577,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8397275,
+          "bytes": 8394599,
           "columns": [
             "source",
             "price_date",
@@ -50591,7 +50591,7 @@
     },
     {
       "month": "2023-11",
-      "commit": "56e19fb925ab3e146fcccdc153e23bb60026a57c",
+      "commit": "da552d72f8a47b13dfe880b8a288159a7445b111",
       "profiles": [
         "events",
         "prices",
@@ -50643,7 +50643,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 146051,
+          "bytes": 146007,
           "columns": [
             "event_id",
             "rank",
@@ -50680,7 +50680,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -50691,7 +50691,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -50708,7 +50708,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8221038,
+          "bytes": 8217533,
           "columns": [
             "source",
             "price_date",
@@ -50897,7 +50897,7 @@
     },
     {
       "month": "2023-12",
-      "commit": "6265b09f510ad5a07a88938f7b6284b18049dcfd",
+      "commit": "ed65495ae8b937a7e80c12c40c9b10b102dd5035",
       "profiles": [
         "events",
         "prices"
@@ -50920,7 +50920,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 440633,
+          "bytes": 441158,
           "columns": [
             "id",
             "event_id",
@@ -50948,7 +50948,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 157668,
+          "bytes": 157178,
           "columns": [
             "event_id",
             "rank",
@@ -50985,7 +50985,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -50996,7 +50996,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -51013,7 +51013,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8545415,
+          "bytes": 8542799,
           "columns": [
             "source",
             "price_date",
@@ -51027,7 +51027,7 @@
     },
     {
       "month": "2024-01",
-      "commit": "f3165979b619a44d5cea264d05bcffe7c721ca4a",
+      "commit": "32c801aafdec2f3ee590ff67a7619f66aac81563",
       "profiles": [
         "events",
         "prices",
@@ -51051,7 +51051,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1044219,
+          "bytes": 1044563,
           "columns": [
             "id",
             "event_id",
@@ -51079,7 +51079,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 177041,
+          "bytes": 175291,
           "columns": [
             "event_id",
             "rank",
@@ -51116,7 +51116,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -51127,7 +51127,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -51144,7 +51144,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8491509,
+          "bytes": 8489236,
           "columns": [
             "source",
             "price_date",
@@ -51333,7 +51333,7 @@
     },
     {
       "month": "2024-02",
-      "commit": "60cbf0aa1ef4ffc9727155bcbc5080c544826aab",
+      "commit": "8b507a4c047c3a3459d5be025b6e5706daa7cd83",
       "profiles": [
         "events",
         "prices",
@@ -51357,7 +51357,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 900065,
+          "bytes": 900177,
           "columns": [
             "id",
             "event_id",
@@ -51385,7 +51385,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 145292,
+          "bytes": 145587,
           "columns": [
             "event_id",
             "rank",
@@ -51422,7 +51422,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -51433,7 +51433,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -51450,7 +51450,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8091127,
+          "bytes": 8087982,
           "columns": [
             "source",
             "price_date",
@@ -51639,7 +51639,7 @@
     },
     {
       "month": "2024-03",
-      "commit": "5635b20dc0863a210f2fdd3049d2982c07f1a4f5",
+      "commit": "7cd324f3288286e50df9af2fbacb1a9a68f8abaf",
       "profiles": [
         "events",
         "prices"
@@ -51662,7 +51662,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1063110,
+          "bytes": 1061471,
           "columns": [
             "id",
             "event_id",
@@ -51690,7 +51690,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 187029,
+          "bytes": 186171,
           "columns": [
             "event_id",
             "rank",
@@ -51727,7 +51727,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -51738,7 +51738,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -51755,7 +51755,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8707538,
+          "bytes": 8704407,
           "columns": [
             "source",
             "price_date",
@@ -51769,7 +51769,7 @@
     },
     {
       "month": "2024-04",
-      "commit": "4b3e822d3ad9f316204a8bab115f606c0caa7956",
+      "commit": "aa71fbaffb17da5370cd8d32f9156c34bcf375c3",
       "profiles": [
         "events",
         "prices",
@@ -51793,7 +51793,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1119939,
+          "bytes": 1118191,
           "columns": [
             "id",
             "event_id",
@@ -51821,7 +51821,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 174416,
+          "bytes": 174572,
           "columns": [
             "event_id",
             "rank",
@@ -51858,7 +51858,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -51869,7 +51869,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -51886,7 +51886,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8485298,
+          "bytes": 8482238,
           "columns": [
             "source",
             "price_date",
@@ -52075,7 +52075,7 @@
     },
     {
       "month": "2024-05",
-      "commit": "08e203f555768ed86439ffa523834bc0cc7e67ea",
+      "commit": "943ea27456af8e81ddc99ff7f77d1663d0b3471f",
       "profiles": [
         "events",
         "prices"
@@ -52098,7 +52098,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1321518,
+          "bytes": 1320476,
           "columns": [
             "id",
             "event_id",
@@ -52126,7 +52126,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 196430,
+          "bytes": 196845,
           "columns": [
             "event_id",
             "rank",
@@ -52163,7 +52163,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -52174,7 +52174,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -52191,7 +52191,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8842631,
+          "bytes": 8839463,
           "columns": [
             "source",
             "price_date",
@@ -52205,7 +52205,7 @@
     },
     {
       "month": "2024-06",
-      "commit": "afff9c1be38c4b6b892c2fcf1865a40ff71c726e",
+      "commit": "227904b90df2cecf5fb4a20776e2a1b0bb13ffd4",
       "profiles": [
         "events",
         "prices",
@@ -52229,7 +52229,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1170265,
+          "bytes": 1172188,
           "columns": [
             "id",
             "event_id",
@@ -52257,7 +52257,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 175093,
+          "bytes": 174919,
           "columns": [
             "event_id",
             "rank",
@@ -52294,7 +52294,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -52305,7 +52305,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -52322,7 +52322,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8698291,
+          "bytes": 8694906,
           "columns": [
             "source",
             "price_date",
@@ -52511,7 +52511,7 @@
     },
     {
       "month": "2024-07",
-      "commit": "64a46430747aee8c572e6a43e32742a10c3a4907",
+      "commit": "b57365e330742a06cb9ca986d36a011e4c9ef7b7",
       "profiles": [
         "events",
         "prices",
@@ -52535,7 +52535,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1231537,
+          "bytes": 1230005,
           "columns": [
             "id",
             "event_id",
@@ -52563,7 +52563,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 187895,
+          "bytes": 188824,
           "columns": [
             "event_id",
             "rank",
@@ -52600,7 +52600,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -52611,7 +52611,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -52628,7 +52628,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 9118244,
+          "bytes": 9114500,
           "columns": [
             "source",
             "price_date",
@@ -52817,7 +52817,7 @@
     },
     {
       "month": "2024-08",
-      "commit": "7f4b5ae328366c1ef93d9b7dbf3d5678db3aedbe",
+      "commit": "f937f3846633898de01176527db41f898a7ced4b",
       "profiles": [
         "events",
         "prices"
@@ -52840,7 +52840,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1350149,
+          "bytes": 1348997,
           "columns": [
             "id",
             "event_id",
@@ -52868,7 +52868,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 205795,
+          "bytes": 206493,
           "columns": [
             "event_id",
             "rank",
@@ -52905,7 +52905,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -52916,7 +52916,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -52933,7 +52933,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 9247142,
+          "bytes": 9245626,
           "columns": [
             "source",
             "price_date",
@@ -52947,7 +52947,7 @@
     },
     {
       "month": "2024-09",
-      "commit": "344311faa3ebaf65268a3aece9a3faeb087cee16",
+      "commit": "e7c120750b29740290dca2b6829d742f03b56cb0",
       "profiles": [
         "events",
         "prices",
@@ -52971,7 +52971,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1234909,
+          "bytes": 1235524,
           "columns": [
             "id",
             "event_id",
@@ -52999,7 +52999,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 196203,
+          "bytes": 195461,
           "columns": [
             "event_id",
             "rank",
@@ -53036,7 +53036,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -53047,7 +53047,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -53064,7 +53064,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 8991628,
+          "bytes": 8988841,
           "columns": [
             "source",
             "price_date",
@@ -53253,7 +53253,7 @@
     },
     {
       "month": "2024-10",
-      "commit": "fbd7b4d80967f33aa5ae0f7d779c01836f9c5627",
+      "commit": "e509baf5fb4097c29a0b98c6f318cf45eedbcb6e",
       "profiles": [
         "events",
         "prices",
@@ -53277,7 +53277,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1045964,
+          "bytes": 1045235,
           "columns": [
             "id",
             "event_id",
@@ -53305,7 +53305,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 155277,
+          "bytes": 154844,
           "columns": [
             "event_id",
             "rank",
@@ -53342,7 +53342,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -53353,7 +53353,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -53370,7 +53370,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 9467488,
+          "bytes": 9465273,
           "columns": [
             "source",
             "price_date",
@@ -53559,7 +53559,7 @@
     },
     {
       "month": "2024-11",
-      "commit": "401e1108f78470aeeae70f4433cd2c54967954c8",
+      "commit": "ad647688479c793259d06d0a087dd0db30467193",
       "profiles": [
         "events",
         "prices",
@@ -53583,7 +53583,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1228704,
+          "bytes": 1228892,
           "columns": [
             "id",
             "event_id",
@@ -53611,7 +53611,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 195115,
+          "bytes": 195321,
           "columns": [
             "event_id",
             "rank",
@@ -53648,7 +53648,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -53659,7 +53659,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -53676,7 +53676,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 9289674,
+          "bytes": 9286709,
           "columns": [
             "source",
             "price_date",
@@ -53865,7 +53865,7 @@
     },
     {
       "month": "2024-12",
-      "commit": "28d9226321a1a808e79702c9ef053d9cbbe21d02",
+      "commit": "63275d4981110bd9bac3af4369d59039095a725e",
       "profiles": [
         "events",
         "prices"
@@ -53888,7 +53888,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1170998,
+          "bytes": 1170015,
           "columns": [
             "id",
             "event_id",
@@ -53916,7 +53916,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 188982,
+          "bytes": 189222,
           "columns": [
             "event_id",
             "rank",
@@ -53953,7 +53953,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -53964,7 +53964,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -53981,7 +53981,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 9680839,
+          "bytes": 9677711,
           "columns": [
             "source",
             "price_date",
@@ -53995,7 +53995,7 @@
     },
     {
       "month": "2025-01",
-      "commit": "33650a501b4028a2827f4d11056b9323bf6855f7",
+      "commit": "841c981e7baef8b94f028634b42468b283c70fa5",
       "profiles": [
         "events",
         "prices",
@@ -54019,7 +54019,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1290697,
+          "bytes": 1290301,
           "columns": [
             "id",
             "event_id",
@@ -54047,7 +54047,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 205126,
+          "bytes": 204632,
           "columns": [
             "event_id",
             "rank",
@@ -54084,7 +54084,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -54095,7 +54095,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -54112,7 +54112,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 9755218,
+          "bytes": 9752840,
           "columns": [
             "source",
             "price_date",
@@ -54301,7 +54301,7 @@
     },
     {
       "month": "2025-02",
-      "commit": "dd4892ed2d3f36c8fa31a67ddf8e73954043cf3b",
+      "commit": "bd0b3b9e38cc11dd561b4fc5fd11d5dd175f3eaa",
       "profiles": [
         "events",
         "prices",
@@ -54325,7 +54325,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1180058,
+          "bytes": 1179434,
           "columns": [
             "id",
             "event_id",
@@ -54353,7 +54353,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 181768,
+          "bytes": 182479,
           "columns": [
             "event_id",
             "rank",
@@ -54390,7 +54390,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -54401,7 +54401,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -54418,7 +54418,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 9013442,
+          "bytes": 9010500,
           "columns": [
             "source",
             "price_date",
@@ -54607,7 +54607,7 @@
     },
     {
       "month": "2025-03",
-      "commit": "9040aa9a0aebe8b70f4b99c4ce7c2e036e3bab46",
+      "commit": "27fa70e8508f1fe1e661a24eb2c0832eb54ca762",
       "profiles": [
         "events",
         "prices"
@@ -54630,7 +54630,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1168233,
+          "bytes": 1167295,
           "columns": [
             "id",
             "event_id",
@@ -54658,7 +54658,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 184472,
+          "bytes": 184540,
           "columns": [
             "event_id",
             "rank",
@@ -54695,7 +54695,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -54706,7 +54706,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -54723,7 +54723,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10054944,
+          "bytes": 10052273,
           "columns": [
             "source",
             "price_date",
@@ -54737,7 +54737,7 @@
     },
     {
       "month": "2025-04",
-      "commit": "0afcfd19e8e1e29f7f00400572440fdb6380fdfc",
+      "commit": "ffd77ec83c2309dc93dbb6e40ab6519f981d84e1",
       "profiles": [
         "events",
         "prices",
@@ -54761,7 +54761,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 966406,
+          "bytes": 964570,
           "columns": [
             "id",
             "event_id",
@@ -54789,7 +54789,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 156161,
+          "bytes": 156007,
           "columns": [
             "event_id",
             "rank",
@@ -54826,7 +54826,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -54837,7 +54837,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -54854,7 +54854,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 9855799,
+          "bytes": 9853472,
           "columns": [
             "source",
             "price_date",
@@ -55043,7 +55043,7 @@
     },
     {
       "month": "2025-05",
-      "commit": "c754d08be3e354fc3dd351f8b6d856a21e5492ba",
+      "commit": "f5709cf13758234802e00e7d7e7d2a6476cefaed",
       "profiles": [
         "events",
         "prices"
@@ -55066,7 +55066,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1269614,
+          "bytes": 1269906,
           "columns": [
             "id",
             "event_id",
@@ -55094,7 +55094,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 192458,
+          "bytes": 192552,
           "columns": [
             "event_id",
             "rank",
@@ -55131,7 +55131,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -55142,7 +55142,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -55159,7 +55159,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10231007,
+          "bytes": 10228422,
           "columns": [
             "source",
             "price_date",
@@ -55173,7 +55173,7 @@
     },
     {
       "month": "2025-06",
-      "commit": "f2c00f6daddfd0e8987aff1e87a68a17380661d4",
+      "commit": "7afb64b8a51ac72d8f27621c4066ccf6c735a788",
       "profiles": [
         "events",
         "prices",
@@ -55197,7 +55197,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1084987,
+          "bytes": 1083813,
           "columns": [
             "id",
             "event_id",
@@ -55225,7 +55225,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 153873,
+          "bytes": 153924,
           "columns": [
             "event_id",
             "rank",
@@ -55262,7 +55262,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -55273,7 +55273,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -55290,7 +55290,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10028866,
+          "bytes": 10026018,
           "columns": [
             "source",
             "price_date",
@@ -55479,7 +55479,7 @@
     },
     {
       "month": "2025-07",
-      "commit": "4a3d6ee2a5221d67f16710a1273a6b45b2adf6ef",
+      "commit": "9053f4137a22ca7eeb14cf1c6d48feeeec16f8cd",
       "profiles": [
         "events",
         "prices"
@@ -55502,7 +55502,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 878720,
+          "bytes": 884132,
           "columns": [
             "id",
             "event_id",
@@ -55530,7 +55530,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 130745,
+          "bytes": 130660,
           "columns": [
             "event_id",
             "rank",
@@ -55567,7 +55567,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -55578,7 +55578,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -55595,7 +55595,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10448451,
+          "bytes": 10445855,
           "columns": [
             "source",
             "price_date",
@@ -55609,7 +55609,7 @@
     },
     {
       "month": "2025-08",
-      "commit": "440b8749fd5476948b8e9f7f3754c07b4da9b57c",
+      "commit": "302dfaca39006f5677bf2deba646194e839f10b3",
       "profiles": [
         "events",
         "prices",
@@ -55633,7 +55633,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1153888,
+          "bytes": 1155149,
           "columns": [
             "id",
             "event_id",
@@ -55661,7 +55661,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 180706,
+          "bytes": 180262,
           "columns": [
             "event_id",
             "rank",
@@ -55698,7 +55698,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -55709,7 +55709,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -55726,7 +55726,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10588052,
+          "bytes": 10585088,
           "columns": [
             "source",
             "price_date",
@@ -55915,7 +55915,7 @@
     },
     {
       "month": "2025-09",
-      "commit": "5cd9cc40cc9a7ebc3e2ea103fc814a348d4254af",
+      "commit": "a5ca58972a4389b27dcf2048d25f21383a56ef27",
       "profiles": [
         "events",
         "prices",
@@ -55939,7 +55939,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 778185,
+          "bytes": 780438,
           "columns": [
             "id",
             "event_id",
@@ -55967,7 +55967,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 120431,
+          "bytes": 120389,
           "columns": [
             "event_id",
             "rank",
@@ -56004,7 +56004,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -56015,7 +56015,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -56032,7 +56032,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10241244,
+          "bytes": 10238975,
           "columns": [
             "source",
             "price_date",
@@ -56221,7 +56221,7 @@
     },
     {
       "month": "2025-10",
-      "commit": "ce478e8ce2a40c9951be545ccf63acdb57300f69",
+      "commit": "b569003942727c403f763c5f2250640e6e4f231b",
       "profiles": [
         "events",
         "prices"
@@ -56244,7 +56244,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 968354,
+          "bytes": 968915,
           "columns": [
             "id",
             "event_id",
@@ -56272,7 +56272,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 147934,
+          "bytes": 147552,
           "columns": [
             "event_id",
             "rank",
@@ -56309,7 +56309,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -56320,7 +56320,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -56337,7 +56337,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10569676,
+          "bytes": 10567443,
           "columns": [
             "source",
             "price_date",
@@ -56351,7 +56351,7 @@
     },
     {
       "month": "2025-11",
-      "commit": "0cc85f2594d87716aa5c7a7cb8103e818a2de49d",
+      "commit": "7ecfef85da1768253ff30ce7df47a1567fcda22b",
       "profiles": [
         "events",
         "prices",
@@ -56375,7 +56375,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 872272,
+          "bytes": 873132,
           "columns": [
             "id",
             "event_id",
@@ -56403,7 +56403,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 138855,
+          "bytes": 139204,
           "columns": [
             "event_id",
             "rank",
@@ -56440,7 +56440,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -56451,7 +56451,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -56468,7 +56468,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10292918,
+          "bytes": 10290704,
           "columns": [
             "source",
             "price_date",
@@ -56657,7 +56657,7 @@
     },
     {
       "month": "2025-12",
-      "commit": "42f8f900119c4a8ee996186221976abbb3b2f505",
+      "commit": "d2eae02314a299d3541e8b1b298a97cb382a619d",
       "profiles": [
         "events",
         "prices"
@@ -56680,7 +56680,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 383623,
+          "bytes": 383625,
           "columns": [
             "id",
             "event_id",
@@ -56708,7 +56708,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 69509,
+          "bytes": 69210,
           "columns": [
             "event_id",
             "rank",
@@ -56745,7 +56745,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -56756,7 +56756,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -56773,7 +56773,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10783038,
+          "bytes": 10780798,
           "columns": [
             "source",
             "price_date",
@@ -56787,7 +56787,7 @@
     },
     {
       "month": "2026-01",
-      "commit": "c994fc91b65fe403509337cb998e02360e9ebfda",
+      "commit": "19bc480d2bb29788525d2d44f10a2af5000d723c",
       "profiles": [
         "events",
         "prices",
@@ -56811,7 +56811,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 722275,
+          "bytes": 722276,
           "columns": [
             "id",
             "event_id",
@@ -56839,7 +56839,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 112302,
+          "bytes": 111792,
           "columns": [
             "event_id",
             "rank",
@@ -56876,7 +56876,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -56887,7 +56887,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -56904,7 +56904,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10857583,
+          "bytes": 10854645,
           "columns": [
             "source",
             "price_date",
@@ -57093,7 +57093,7 @@
     },
     {
       "month": "2026-02",
-      "commit": "39afcdeb76596e8d8170c33797c9bd7aee39709d",
+      "commit": "ee999111965842681bbd8ebf39083cc76285301e",
       "profiles": [
         "events",
         "prices"
@@ -57116,7 +57116,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1053034,
+          "bytes": 1053459,
           "columns": [
             "id",
             "event_id",
@@ -57144,7 +57144,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 153613,
+          "bytes": 153944,
           "columns": [
             "event_id",
             "rank",
@@ -57181,7 +57181,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -57192,7 +57192,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -57209,7 +57209,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 9881904,
+          "bytes": 9879602,
           "columns": [
             "source",
             "price_date",
@@ -57223,7 +57223,7 @@
     },
     {
       "month": "2026-03",
-      "commit": "46d2baeed4fa2286db1979e26583da8d6fb634b7",
+      "commit": "110cdc6f524f5214617ab58e0459bf72f397e6ea",
       "profiles": [
         "events",
         "prices",
@@ -57247,7 +57247,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1127673,
+          "bytes": 1128019,
           "columns": [
             "id",
             "event_id",
@@ -57275,7 +57275,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 165781,
+          "bytes": 165853,
           "columns": [
             "event_id",
             "rank",
@@ -57312,7 +57312,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -57323,7 +57323,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -57340,7 +57340,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 11038051,
+          "bytes": 11035408,
           "columns": [
             "source",
             "price_date",
@@ -57529,7 +57529,7 @@
     },
     {
       "month": "2026-04",
-      "commit": "b48260f6b9a0bde638ccda90114c23de2ea856c2",
+      "commit": "958506811507d3bccac0b2566aab96cb7ce5a27b",
       "profiles": [
         "events",
         "prices",
@@ -57553,7 +57553,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 901500,
+          "bytes": 901608,
           "columns": [
             "id",
             "event_id",
@@ -57618,7 +57618,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -57629,7 +57629,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -57646,7 +57646,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10766331,
+          "bytes": 10763884,
           "columns": [
             "source",
             "price_date",
@@ -57835,7 +57835,7 @@
     },
     {
       "month": "2026-05",
-      "commit": "d34d1f359d31109439c41eecade51a7b2e248fed",
+      "commit": "bb3612f374f09e792ea1b3be559fd12285646515",
       "profiles": [
         "events",
         "prices"
@@ -57858,7 +57858,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1273787,
+          "bytes": 1273781,
           "columns": [
             "id",
             "event_id",
@@ -57886,7 +57886,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 182157,
+          "bytes": 181036,
           "columns": [
             "event_id",
             "rank",
@@ -57923,7 +57923,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -57934,7 +57934,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -57951,7 +57951,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 11243996,
+          "bytes": 11240424,
           "columns": [
             "source",
             "price_date",
@@ -57965,7 +57965,7 @@
     },
     {
       "month": "2026-06",
-      "commit": "3a2ef7e612042f8c07bb366b8891662d64c11b98",
+      "commit": "cad9a5fd230f598d537537078dc0c0e29ed8c806",
       "profiles": [
         "events",
         "prices",
@@ -57989,7 +57989,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 969941,
+          "bytes": 969239,
           "columns": [
             "id",
             "event_id",
@@ -58054,7 +58054,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -58065,7 +58065,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -58082,7 +58082,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10958026,
+          "bytes": 10955196,
           "columns": [
             "source",
             "price_date",
@@ -58271,7 +58271,7 @@
     },
     {
       "month": "2026-07",
-      "commit": "0c43048f8a35f5edceb85c520a867478af4b107b",
+      "commit": "4aacdd0473fd4db687786319b259f59eaab6c5b3",
       "profiles": [
         "events",
         "prices"
@@ -58294,7 +58294,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1340601,
+          "bytes": 1341922,
           "columns": [
             "id",
             "event_id",
@@ -58322,7 +58322,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 209564,
+          "bytes": 208317,
           "columns": [
             "event_id",
             "rank",
@@ -58359,7 +58359,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -58370,7 +58370,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -58387,7 +58387,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 11527458,
+          "bytes": 11520727,
           "columns": [
             "source",
             "price_date",
@@ -58401,7 +58401,7 @@
     },
     {
       "month": "2026-08",
-      "commit": "24f9895ea3bed4652a8e152b218c95d71ffbabab",
+      "commit": "5933386fa382e0d8eb66ad99500c3c493a4c26ab",
       "profiles": [
         "events",
         "prices",
@@ -58411,7 +58411,7 @@
         {
           "name": "events",
           "file": "events.dump.gz",
-          "bytes": 4105,
+          "bytes": 4095,
           "columns": [
             "id",
             "name",
@@ -58425,7 +58425,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1329839,
+          "bytes": 1328565,
           "columns": [
             "id",
             "event_id",
@@ -58441,7 +58441,7 @@
         {
           "name": "decks",
           "file": "decks.dump.gz",
-          "bytes": 2103427,
+          "bytes": 2107364,
           "columns": [
             "id",
             "event_id",
@@ -58453,7 +58453,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 221014,
+          "bytes": 216382,
           "columns": [
             "event_id",
             "rank",
@@ -58468,7 +58468,7 @@
         {
           "name": "archetypes",
           "file": "archetypes.dump.gz",
-          "bytes": 129981,
+          "bytes": 129969,
           "columns": [
             "id",
             "deck_id",
@@ -58481,7 +58481,7 @@
         {
           "name": "players",
           "file": "players.dump.gz",
-          "bytes": 42951,
+          "bytes": 42935,
           "columns": [
             "id",
             "name"
@@ -58490,7 +58490,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -58501,7 +58501,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -58518,7 +58518,7 @@
         {
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
-          "bytes": 10487156,
+          "bytes": 10479895,
           "columns": [
             "source",
             "price_date",
@@ -58707,7 +58707,7 @@
     },
     {
       "month": "2026-09",
-      "commit": "b1809aa750eda6fa3eec36f9764f425363de0aa4",
+      "commit": "6cf51bbffbc26dd739c9d43c4107be9d3ec79495",
       "profiles": [
         "events",
         "prices"
@@ -58716,7 +58716,7 @@
         {
           "name": "events",
           "file": "events.dump.gz",
-          "bytes": 3992,
+          "bytes": 3970,
           "columns": [
             "id",
             "name",
@@ -58730,7 +58730,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1144676,
+          "bytes": 1144291,
           "columns": [
             "id",
             "event_id",
@@ -58746,7 +58746,7 @@
         {
           "name": "decks",
           "file": "decks.dump.gz",
-          "bytes": 2076678,
+          "bytes": 2059927,
           "columns": [
             "id",
             "event_id",
@@ -58758,7 +58758,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 204494,
+          "bytes": 199509,
           "columns": [
             "event_id",
             "rank",
@@ -58773,7 +58773,7 @@
         {
           "name": "archetypes",
           "file": "archetypes.dump.gz",
-          "bytes": 117115,
+          "bytes": 117079,
           "columns": [
             "id",
             "deck_id",
@@ -58795,7 +58795,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -58806,7 +58806,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -58837,7 +58837,7 @@
     },
     {
       "month": "2026-10",
-      "commit": "32e4acc67719bd42317d2c9505fa9ad4e69c7d66",
+      "commit": "f73e06d43b7e8a20815daed377e27e8e37bcc3ed",
       "profiles": [
         "events",
         "prices"
@@ -58846,7 +58846,7 @@
         {
           "name": "events",
           "file": "events.dump.gz",
-          "bytes": 4143,
+          "bytes": 4151,
           "columns": [
             "id",
             "name",
@@ -58860,7 +58860,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 1042053,
+          "bytes": 1041744,
           "columns": [
             "id",
             "event_id",
@@ -58876,7 +58876,7 @@
         {
           "name": "decks",
           "file": "decks.dump.gz",
-          "bytes": 2186346,
+          "bytes": 2181191,
           "columns": [
             "id",
             "event_id",
@@ -58888,7 +58888,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 187540,
+          "bytes": 180251,
           "columns": [
             "event_id",
             "rank",
@@ -58903,7 +58903,7 @@
         {
           "name": "archetypes",
           "file": "archetypes.dump.gz",
-          "bytes": 102642,
+          "bytes": 102754,
           "columns": [
             "id",
             "deck_id",
@@ -58916,7 +58916,7 @@
         {
           "name": "players",
           "file": "players.dump.gz",
-          "bytes": 40488,
+          "bytes": 40522,
           "columns": [
             "id",
             "name"
@@ -58925,7 +58925,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -58936,7 +58936,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -58967,7 +58967,7 @@
     },
     {
       "month": "2026-11",
-      "commit": "3ed4727d3fafa54b689a52f1d6f6617a7cca04b6",
+      "commit": "d2559f84cb44d00db6354f193beff747d4acf59a",
       "profiles": [
         "events",
         "prices"
@@ -58976,7 +58976,7 @@
         {
           "name": "events",
           "file": "events.dump.gz",
-          "bytes": 3975,
+          "bytes": 3963,
           "columns": [
             "id",
             "name",
@@ -58990,7 +58990,7 @@
         {
           "name": "matches",
           "file": "matches.dump.gz",
-          "bytes": 998535,
+          "bytes": 1000157,
           "columns": [
             "id",
             "event_id",
@@ -59006,7 +59006,7 @@
         {
           "name": "decks",
           "file": "decks.dump.gz",
-          "bytes": 1977515,
+          "bytes": 1989476,
           "columns": [
             "id",
             "event_id",
@@ -59018,7 +59018,7 @@
         {
           "name": "standings",
           "file": "standings.dump.gz",
-          "bytes": 171872,
+          "bytes": 169271,
           "columns": [
             "event_id",
             "rank",
@@ -59033,7 +59033,7 @@
         {
           "name": "archetypes",
           "file": "archetypes.dump.gz",
-          "bytes": 90805,
+          "bytes": 90576,
           "columns": [
             "id",
             "deck_id",
@@ -59046,7 +59046,7 @@
         {
           "name": "players",
           "file": "players.dump.gz",
-          "bytes": 34157,
+          "bytes": 34096,
           "columns": [
             "id",
             "name"
@@ -59055,7 +59055,7 @@
         {
           "name": "catalog_items",
           "file": "catalog_items.dump.gz",
-          "bytes": 443247,
+          "bytes": 447434,
           "columns": [
             "catalog_id",
             "kind",
@@ -59066,7 +59066,7 @@
         {
           "name": "catalog_price_definitions",
           "file": "catalog_price_definitions.dump.gz",
-          "bytes": 2089512,
+          "bytes": 2119524,
           "columns": [
             "source",
             "catalog_id",
@@ -59084,6 +59084,136 @@
           "name": "catalog_price_history",
           "file": "catalog_price_history.dump.gz",
           "bytes": 11276942,
+          "columns": [
+            "source",
+            "price_date",
+            "catalog_id",
+            "sell_price",
+            "first_seen_at",
+            "last_seen_at"
+          ]
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "commit": "726d9342969a5a6aae6d6d470047e913a18249c7",
+      "profiles": [
+        "events",
+        "prices"
+      ],
+      "tables": [
+        {
+          "name": "events",
+          "file": "events.dump.gz",
+          "bytes": 3898,
+          "columns": [
+            "id",
+            "name",
+            "date",
+            "format",
+            "kind",
+            "rounds",
+            "players"
+          ]
+        },
+        {
+          "name": "matches",
+          "file": "matches.dump.gz",
+          "bytes": 812470,
+          "columns": [
+            "id",
+            "event_id",
+            "round",
+            "player",
+            "opponent",
+            "record",
+            "result",
+            "isbye",
+            "games"
+          ]
+        },
+        {
+          "name": "decks",
+          "file": "decks.dump.gz",
+          "bytes": 1836463,
+          "columns": [
+            "id",
+            "event_id",
+            "player",
+            "mainboard",
+            "sideboard"
+          ]
+        },
+        {
+          "name": "standings",
+          "file": "standings.dump.gz",
+          "bytes": 142678,
+          "columns": [
+            "event_id",
+            "rank",
+            "player",
+            "record",
+            "points",
+            "omwp",
+            "gwp",
+            "owp"
+          ]
+        },
+        {
+          "name": "archetypes",
+          "file": "archetypes.dump.gz",
+          "bytes": 83626,
+          "columns": [
+            "id",
+            "deck_id",
+            "name",
+            "archetype",
+            "archetype_id",
+            "provider"
+          ]
+        },
+        {
+          "name": "players",
+          "file": "players.dump.gz",
+          "bytes": 30413,
+          "columns": [
+            "id",
+            "name"
+          ]
+        },
+        {
+          "name": "catalog_items",
+          "file": "catalog_items.dump.gz",
+          "bytes": 447434,
+          "columns": [
+            "catalog_id",
+            "kind",
+            "first_seen_at",
+            "last_seen_at"
+          ]
+        },
+        {
+          "name": "catalog_price_definitions",
+          "file": "catalog_price_definitions.dump.gz",
+          "bytes": 2119524,
+          "columns": [
+            "source",
+            "catalog_id",
+            "source_name",
+            "source_cardset",
+            "source_rarity",
+            "source_version",
+            "source_foil",
+            "first_seen_at",
+            "last_seen_at",
+            "raw"
+          ]
+        },
+        {
+          "name": "catalog_price_history",
+          "file": "catalog_price_history.dump.gz",
+          "bytes": 6780222,
           "columns": [
             "source",
             "price_date",
