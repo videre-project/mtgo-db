@@ -1,6 +1,6 @@
 {
   "month": "2026-10",
-  "generated_at": "2026-12-01T06:18:34.834Z",
+  "generated_at": "2027-01-01T06:15:14.897Z",
   "source": "postgres-replica-prod",
   "format": "csv",
   "compression": 9,
@@ -8,14 +8,14 @@
     "events",
     "prices"
   ],
-  "event_count": 386,
+  "event_count": 387,
   "price_count": 3275473,
   "cards_count": 0,
   "tables": [
     {
       "name": "events",
       "file": "events.dump.gz",
-      "bytes": 4143,
+      "bytes": 4151,
       "columns": [
         "id",
         "name",
@@ -29,7 +29,7 @@
     {
       "name": "matches",
       "file": "matches.dump.gz",
-      "bytes": 1042053,
+      "bytes": 1041744,
       "columns": [
         "id",
         "event_id",
@@ -45,7 +45,7 @@
     {
       "name": "decks",
       "file": "decks.dump.gz",
-      "bytes": 2186346,
+      "bytes": 2181191,
       "columns": [
         "id",
         "event_id",
@@ -57,7 +57,7 @@
     {
       "name": "standings",
       "file": "standings.dump.gz",
-      "bytes": 187540,
+      "bytes": 180251,
       "columns": [
         "event_id",
         "rank",
@@ -72,7 +72,7 @@
     {
       "name": "archetypes",
       "file": "archetypes.dump.gz",
-      "bytes": 102642,
+      "bytes": 102754,
       "columns": [
         "id",
         "deck_id",
@@ -85,7 +85,7 @@
     {
       "name": "players",
       "file": "players.dump.gz",
-      "bytes": 40488,
+      "bytes": 40522,
       "columns": [
         "id",
         "name"
@@ -94,7 +94,7 @@
     {
       "name": "catalog_items",
       "file": "catalog_items.dump.gz",
-      "bytes": 443247,
+      "bytes": 447434,
       "columns": [
         "catalog_id",
         "kind",
@@ -105,7 +105,7 @@
     {
       "name": "catalog_price_definitions",
       "file": "catalog_price_definitions.dump.gz",
-      "bytes": 2089512,
+      "bytes": 2119524,
       "columns": [
         "source",
         "catalog_id",
