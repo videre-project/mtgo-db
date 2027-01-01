@@ -1,6 +1,6 @@
 {
   "month": "2025-06",
-  "generated_at": "2026-12-01T06:14:17.562Z",
+  "generated_at": "2027-01-01T06:12:02.411Z",
   "source": "postgres-replica-prod",
   "format": "csv",
   "compression": 9,
@@ -30,7 +30,7 @@
     {
       "name": "matches",
       "file": "matches.dump.gz",
-      "bytes": 1084987,
+      "bytes": 1083813,
       "columns": [
         "id",
         "event_id",
@@ -58,7 +58,7 @@
     {
       "name": "standings",
       "file": "standings.dump.gz",
-      "bytes": 153873,
+      "bytes": 153924,
       "columns": [
         "event_id",
         "rank",
@@ -95,7 +95,7 @@
     {
       "name": "catalog_items",
       "file": "catalog_items.dump.gz",
-      "bytes": 443247,
+      "bytes": 447434,
       "columns": [
         "catalog_id",
         "kind",
@@ -106,7 +106,7 @@
     {
       "name": "catalog_price_definitions",
       "file": "catalog_price_definitions.dump.gz",
-      "bytes": 2089512,
+      "bytes": 2119524,
       "columns": [
         "source",
         "catalog_id",
@@ -123,7 +123,7 @@
     {
       "name": "catalog_price_history",
       "file": "catalog_price_history.dump.gz",
-      "bytes": 10028866,
+      "bytes": 10026018,
       "columns": [
         "source",
         "price_date",
